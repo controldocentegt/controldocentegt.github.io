@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de Cuenta y Datos | RubriMaker</title>
+<meta name="description" content="Solicitud oficial de revocación de licencia activa y eliminación de datos para RubriMaker conforme a las directrices de privacidad de ProfeTools GT y Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --brand:       #7c3aed;
+  --brand-dark:  #5b21b6;
+  --brand-glow:  rgba(124, 58, 237, 0.35);
+  --accent:      #a78bfa;
+  --bg-base:     #0f0a1e;
+  --bg-card:     #16112b;
+  --bg-sidebar:  #130e24;
+  --border:      rgba(167, 139, 250, 0.15);
+  --text:        #f1f0f7;
+  --text-muted:  #8b87a5;
+  --rojo-alerta: #ef4444;
+  --verde:       #10b981;
+  --sidebar-w:   270px;
+  --radius:      14px;
+  --shadow:      0 4px 24px rgba(124,58,237,0.12);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-base);
+  color: var(--text);
+  display: flex;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sidebar {
+  width: var(--sidebar-w);
+  background: var(--bg-sidebar);
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100%;
+  border-right: 1px solid var(--border);
+  box-shadow: 4px 0 30px rgba(0,0,0,0.4);
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.sidebar-brand .brand-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 4px 16px var(--brand-glow);
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.3px;
+}
+
+.sidebar-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.menu-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+.menu { display: flex; flex-direction: column; gap: 5px; }
+
+.menu a {
+  text-decoration: none;
+  color: var(--text-muted);
+  background: rgba(255,255,255,0.03);
+  padding: 11px 14px;
+  border-radius: 10px;
+  transition: all 0.2s;
+  font-weight: 600;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid transparent;
+}
+
+.menu a:hover {
+  background: rgba(124,58,237,0.12);
+  color: var(--accent);
+  border-color: var(--border);
+  transform: translateX(3px);
+}
+
+.menu a.active {
+  background: rgba(124,58,237,0.2);
+  color: var(--accent);
+  border-color: rgba(124,58,237,0.4);
+  box-shadow: 0 2px 12px var(--brand-glow);
+}
+
+.menu a .icon { font-size: 16px; width: 20px; text-align: center; flex-shrink: 0; }
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.sidebar-footer img { width: 28px; height: 28px; border-radius: 50%; }
+
+.main {
+  margin-left: var(--sidebar-w);
+  width: calc(100% - var(--sidebar-w));
+  padding: 36px 48px;
+}
+
+.hero {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--rojo-alerta);
+  border-radius: var(--radius);
+  padding: 32px 36px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: rgba(239,68,68,0.15);
+  border: 1px solid rgba(239,68,68,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  flex-shrink: 0;
+}
+
+.hero-text h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.hero-text p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section h2::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 18px;
+  background: var(--brand);
+  border-radius: 3px;
+}
+
+.section p {
+  color: #c4c1d8;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.section p:last-child { margin-bottom: 0; }
+
+.section.danger {
+  border-left: 5px solid var(--rojo-alerta);
+  background: rgba(239,68,68,0.06);
+}
+.section.danger h2::before { background: var(--rojo-alerta); }
+
+.form-box {
+  background: rgba(0,0,0,0.25);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 14px;
+}
+
+.form-group { margin-bottom: 16px; }
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.form-group label .req { color: var(--rojo-alerta); }
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--brand-glow);
+}
+
+.form-help {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.btn-delete {
+  background: var(--rojo-alerta);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.btn-copy {
+  background: transparent;
+  color: var(--text-muted);
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.btn-copy:hover { color: white; border-color: var(--accent); }
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: 12px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+  body { flex-direction: column; }
+  .sidebar { position: relative; width: 100%; height: auto; padding: 24px 20px; }
+  .main { margin-left: 0; width: 100%; padding: 20px 18px; }
+  .hero { padding: 20px; gap: 14px; }
+  .hero-text h1 { font-size: 22px; }
+  .btn-delete, .btn-copy { width: 100%; margin: 6px 0 0 0; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon">📋</div>
+    <h2>RubriMaker</h2>
+  </div>
+  <p class="sidebar-sub">Evaluador de proyectos y rúbricas para docentes.</p>
+  <p class="menu-label">Navegación</p>
+  <nav class="menu">
+    <a href="index.html"><span class="icon">🏠</span> Inicio</a>
+    <a href="eliminacion-datos.html" class="active"><span class="icon">🗑️</span> Eliminación de Datos</a>
+    <a href="../control/index.html"><span class="icon">📱</span> Control Docente GT</a>
+    <a href="../profetools-suite/index.html"><span class="icon">🖥️</span> iCade</a>
+    <a href="https://www.youtube.com/@ControlDocenteGT" target="_blank"><span class="icon">▶️</span> Canal de YouTube</a>
+    <a href="../index.html"><span class="icon">⬅️</span> Volver al Hub</a>
+  </nav>
+  <a href="../index.html" class="sidebar-footer">
+    <img src="../Desarrollador%20(2).png" alt="ProfeTools GT">
+    <span>ProfeTools GT</span>
+  </a>
+</div>
+
+<div class="main">
+
+  <div class="hero">
+    <div class="hero-icon">🗑️</div>
+    <div class="hero-text">
+      <h1>Eliminación de Cuenta y Datos | RubriMaker</h1>
+      <p>Cumplimiento oficial de privacidad de datos. Permite a los usuarios solicitar la baja de su licencia activa y la supresión de registros de evaluación.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>1. Modelo de Datos y Privacidad</h2>
+    <p>RubriMaker funciona primordialmente de forma local en el navegador o equipo del docente. Las rúbricas, escalas y calificaciones se almacenan localmente en tu almacenamiento de navegador (LocalStorage/IndexedDB) o en archivos exportados de Excel.</p>
+    <p>La vinculación con nuestros servidores se limita a la validación de la <strong>Licencia Activa</strong> del docente o institución.</p>
+  </div>
+
+  <div class="section danger">
+    <h2>2. Requisito Indispensable: Licencia Activa a Eliminar</h2>
+    <p>Para procesar la revocación y eliminación de registros en nuestra base de datos, <strong>debes indicar el Código de Licencia Activa</strong> asignado a tu cuenta de RubriMaker.</p>
+  </div>
+
+  <div class="section">
+    <h2>3. Formulario de Solicitud</h2>
+    <div class="form-box">
+      <form id="deleteForm" onsubmit="event.preventDefault(); submitDelete();">
+        <div class="form-group">
+          <label for="inputLicencia">Código de Licencia Activa a Eliminar <span class="req">*</span></label>
+          <input type="text" id="inputLicencia" placeholder="Ej: RUBRI-XXXX-XXXX-XXXX" required>
+        </div>
+        <div class="form-group">
+          <label for="inputEmail">Correo Electrónico de Contacto <span class="req">*</span></label>
+          <input type="email" id="inputEmail" placeholder="docente@ejemplo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="inputNombre">Nombre o Institución</label>
+          <input type="text" id="inputNombre" placeholder="Nombre completo">
+        </div>
+        <div style="margin-top: 18px;">
+          <button type="submit" class="btn-delete">✉️ Enviar Solicitud por Correo</button>
+          <button type="button" class="btn-copy" onclick="copyTemplate()">📋 Copiar al Portapapeles</button>
+        </div>
+      </form>
+      <div id="copyNotice" style="display:none; color:var(--verde); font-size:12px; margin-top:10px; font-weight:700;">
+        ✓ Datos copiados. Puedes enviarlos a: joseortiz@profetoolsgt.com
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. Datos Locales del Navegador</h2>
+    <p>Para borrar los datos almacenados localmente en tu computadora:</p>
+    <p>Abre las herramientas de tu navegador &gt; Configuración &gt; Privacidad y seguridad &gt; Borrar datos de navegación (selecciona cookies y datos del sitio para profetoolsgt.com).</p>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 RubriMaker — ProfeTools GT. Todos los derechos reservados.</p>
+  </div>
+
+</div>
+
+<script>
+function submitDelete() {
+  const lic = document.getElementById('inputLicencia').value.trim();
+  const mail = document.getElementById('inputEmail').value.trim();
+  const nom = document.getElementById('inputNombre').value.trim();
+
+  if(!lic || !mail) { alert("Completa los campos obligatorios."); return; }
+  const subject = encodeURIComponent("Solicitud de Eliminación de Licencia - RubriMaker: " + lic);
+  let body = "SOLICITUD DE ELIMINACIÓN DE LICENCIA Y REGISTROS - RUBRIMAKER\n\n";
+  body += "• LICENCIA ACTIVA A ELIMINAR: " + lic + "\n";
+  body += "• CORREO: " + mail + "\n";
+  if (nom) body += "• NOMBRE / COLEGIO: " + nom + "\n";
+  body += "\nSolicito la baja de la licencia activa y borrado de registros.";
+
+  window.location.href = "mailto:joseortiz@profetoolsgt.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+}
+
+function copyTemplate() {
+  const lic = document.getElementById('inputLicencia').value.trim() || "[CÓDIGO_LICENCIA]";
+  const mail = document.getElementById('inputEmail').value.trim() || "[TU_CORREO]";
+  let body = "Asunto: Solicitud de Eliminación de Licencia - RubriMaker: " + lic + "\n\n";
+  body += "Para: joseortiz@profetoolsgt.com\n\n";
+  body += "• LICENCIA ACTIVA A ELIMINAR: " + lic + "\n";
+  body += "• CORREO: " + mail + "\n";
+  navigator.clipboard.writeText(body).then(() => {
+    document.getElementById('copyNotice').style.display = 'block';
+    setTimeout(() => { document.getElementById('copyNotice').style.display = 'none'; }, 5000);
+  });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de Cuenta, Licencia y Datos | iCade GT</title>
+<meta name="description" content="Solicitud oficial de revocación de licencia activa, eliminación de cuenta y supresión de datos asociados para el software iCade GT conforme a los estándares de privacidad y servicios de Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Merriweather+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --azul-brand: #0f2b5c;
+  --azul-med:   #1565c0;
+  --azul-claro: #e3f2fd;
+  --acento:     #2979ff;
+  --dorado:     #f59e0b;
+  --fondo:      #f0f4fb;
+  --blanco:     #ffffff;
+  --texto:      #2c3e50;
+  --texto-suave:#607d8b;
+  --amarillo:   #ffb300;
+  --rojo-alerta:#dc2626;
+  --verde:      #10b981;
+  --sombra:     0 4px 20px rgba(15,43,92,0.12);
+  --radio:      16px;
+  --sidebar-w:  270px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-w);
+  background: linear-gradient(175deg, #091a36 0%, #0c254e 60%, #103369 100%);
+  color: white;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100%;
+  box-shadow: 4px 0 24px rgba(9,26,54,0.30);
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.sidebar-brand img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.4);
+}
+
+.sidebar h2 {
+  font-family: 'Merriweather Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+}
+
+.sidebar-sub {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+  margin-top: 6px;
+  line-height: 1.5;
+  padding-left: 2px;
+}
+
+.menu-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.88);
+  background: rgba(255,255,255,0.06);
+  padding: 11px 14px;
+  border-radius: 10px;
+  transition: all 0.2s;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.menu a:hover {
+  background: rgba(255,255,255,0.18);
+  color: white;
+  transform: translateX(3px);
+}
+
+.menu a.active {
+  background: white;
+  color: var(--azul-brand);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+
+.menu a .icon { font-size: 16px; width: 20px; text-align: center; flex-shrink: 0; }
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  font-size: 12px;
+  opacity: 0.65;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.sidebar-footer img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
+
+.main {
+  margin-left: var(--sidebar-w);
+  width: calc(100% - var(--sidebar-w));
+  padding: 36px 44px;
+}
+
+.hero-banner { margin-bottom: 28px; border-radius: var(--radio); box-shadow: var(--sombra); }
+
+.hero {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  padding: 36px 40px;
+  box-shadow: var(--sombra);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  border-left: 5px solid var(--rojo-alerta);
+}
+
+.app-logo {
+  width: 90px; height: 90px;
+  border-radius: 18px; object-fit: cover;
+  border: 3px solid #fee2e2;
+  box-shadow: 0 4px 16px rgba(220,38,38,0.15);
+  flex-shrink: 0;
+}
+
+.hero-text h1 {
+  font-family: 'Merriweather Sans', sans-serif;
+  color: var(--azul-brand); font-size: 30px; font-weight: 700;
+  margin-bottom: 6px; letter-spacing: -0.5px;
+}
+
+.hero-text .badge {
+  display: inline-block;
+  background: #fee2e2;
+  color: var(--rojo-alerta);
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-top: 8px;
+  letter-spacing: 0.3px;
+}
+
+.section {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  padding: 30px 34px;
+  margin-bottom: 22px;
+  box-shadow: var(--sombra);
+}
+
+.section h2 {
+  font-family: 'Merriweather Sans', sans-serif;
+  color: var(--azul-brand); font-size: 19px; font-weight: 700;
+  margin-bottom: 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+
+.section h2::before {
+  content: '';
+  display: inline-block;
+  width: 4px; height: 20px;
+  background: var(--acento);
+  border-radius: 4px; flex-shrink: 0;
+}
+
+.section p { line-height: 1.85; margin-bottom: 14px; font-size: 15px; color: var(--texto); }
+.section p:last-child { margin-bottom: 0; }
+.section ul { padding-left: 20px; line-height: 2.1; font-size: 15px; }
+.section ul li { margin-bottom: 4px; }
+
+.section.warning { background: #fffbf0; border-left: 5px solid var(--amarillo); }
+.section.warning h2::before { background: var(--amarillo); }
+.section.warning strong { color: #b45309; }
+
+.section.info { background: #eef4ff; border-left: 5px solid var(--acento); }
+
+.section.danger { background: #fef2f2; border-left: 5px solid var(--rojo-alerta); }
+.section.danger h2::before { background: var(--rojo-alerta); }
+
+.data-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+  list-style: none;
+  padding: 0;
+}
+
+.data-list li {
+  background: #fee2e2;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #991b1b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.data-list li::before { content: '🗑️'; font-size: 14px; }
+
+/* ── FORMULARIO INTERACTIVO ── */
+.form-box {
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 16px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--azul-brand);
+  margin-bottom: 6px;
+}
+
+.form-group label .req {
+  color: var(--rojo-alerta);
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--texto);
+  background: white;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: var(--acento);
+  box-shadow: 0 0 0 3px rgba(41, 121, 255, 0.15);
+}
+
+.form-help {
+  font-size: 12px;
+  color: var(--texto-suave);
+  margin-top: 4px;
+}
+
+.btn-delete-request {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--rojo-alerta);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.3);
+}
+
+.btn-delete-request:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.4);
+}
+
+.btn-copy-template {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: var(--texto);
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.2s;
+}
+
+.btn-copy-template:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--azul-claro);
+  border: 1.5px solid rgba(13,71,161,0.18);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 700;
+  color: var(--azul-brand);
+  font-size: 15px;
+  margin-top: 6px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contact-email:hover { background: var(--azul-brand); color: white; }
+
+.footer {
+  margin-top: 40px; text-align: center;
+  padding: 28px; color: var(--texto-suave); font-size: 13px;
+  border-top: 1px solid #dde6f3;
+}
+
+.dev { margin-top: 10px; display: flex; justify-content: center; align-items: center; gap: 8px; }
+.dev-logo { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
+
+@media(max-width:900px) {
+  body { flex-direction: column; }
+  .sidebar { position: relative; width: 100%; height: auto; padding: 24px 20px; }
+  .sidebar-footer { margin-top: 20px; }
+  .main { margin-left: 0; width: 100%; padding: 20px 18px; }
+  .hero { padding: 24px; gap: 18px; }
+  .hero-text h1 { font-size: 24px; }
+  .section { padding: 22px 20px; }
+  .btn-copy-template { margin-left: 0; margin-top: 10px; width: 100%; justify-content: center; }
+  .btn-delete-request { width: 100%; justify-content: center; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-brand">
+    <img src="../icade-icon.png" alt="iCade GT">
+    <h2>iCade</h2>
+  </div>
+  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares.</p>
+  <p class="menu-label">Navegación</p>
+  <nav class="menu">
+    <a href="index.html"><span class="icon">🏠</span> Inicio</a>
+    <a href="mailto:joseortiz@profetoolsgt.com" class="comprar"><span class="icon">⭐</span> Solicitar Demo / Precio</a>
+    <a href="privacidad.html"><span class="icon">🔒</span> Política de Privacidad</a>
+    <a href="terminos.html"><span class="icon">📄</span> Términos de Uso</a>
+    <a href="seguridad.html"><span class="icon">🛡️</span> Seguridad y Google</a>
+    <a href="eliminacion-datos.html" class="active"><span class="icon">🗑️</span> Eliminación de Datos</a>
+    <a href="../control/index.html"><span class="icon">📱</span> Control Docente GT</a>
+    <a href="../rubrimaker/index.html"><span class="icon">📋</span> RubriMaker</a>
+    <a href="https://www.youtube.com/@ControlDocenteGT" target="_blank"><span class="icon">▶️</span> Canal de YouTube</a>
+    <a href="../index.html" style="margin-top: 5px;"><span class="icon">⬅️</span> Volver al Hub</a>
+  </nav>
+  <a href="../index.html" class="sidebar-footer">
+    <img src="../Desarrollador%20(2).png" alt="ProfeTools GT">
+    <span>ProfeTools GT</span>
+  </a>
+</div>
+
+<div class="main">
+
+  <!-- BANNER CSS -->
+  <div class="hero-banner" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #7f1d1d 100%); border-radius: 16px; margin-bottom: 28px; padding: 36px 40px; color: white; position: relative; overflow: hidden; box-shadow: 0 4px 20px rgba(15,23,42,0.3); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
+    <div style="position: absolute; right: -50px; top: -50px; width: 200px; height: 200px; background: rgba(255,255,255,0.05); border-radius: 50%;"></div>
+    
+    <div style="position: relative; z-index: 1; flex: 1; min-width: 250px;">
+      <span style="display: inline-block; background: rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 20px; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin-bottom: 16px; text-transform: uppercase;">Control de Privacidad y Google APIs</span>
+      <h2 style="font-family: 'Merriweather Sans', sans-serif; font-size: 32px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.5px; color: white;">Eliminación de Cuenta, Licencia y Datos</h2>
+      <p style="font-size: 15px; opacity: 0.95; line-height: 1.6; margin-bottom: 0;">Procedimiento formal para solicitar la baja definitiva de tu licencia institucional, desvinculación de Cloud Sync y supresión de registros de iCade GT.</p>
+    </div>
+    
+    <div style="position: relative; z-index: 1; font-size: 68px; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));">
+      🗑️
+    </div>
+  </div>
+
+  <div class="hero">
+    <img src="../icade-icon.png" alt="Logo iCade GT" class="app-logo">
+    <div class="hero-text">
+      <h1>Eliminación de Cuenta y Licencia Institucional</h1>
+      <span class="badge">Google API & Data Privacy Policy · Mayo 2026</span>
+    </div>
+  </div>
+
+  <!-- MODELO DE IDENTIFICACIÓN Y CUENTA -->
+  <div class="section">
+    <h2>1. Modelo de Licenciamiento y Datos</h2>
+    <p><strong>iCade GT</strong> es un software de escritorio para la administración y control escolar integral. Opera principalmente bajo un modelo <em>local e institucional</em> mediante un <strong>Código de Licencia Activa</strong> asignado al establecimiento o usuario autorizado.</p>
+    <p>La solicitud de eliminación implica la desactivación y baja irrevocable de dicha licencia en nuestros servidores de validación, así como la cancelación definitiva de los permisos y metadatos de sincronización Cloud Sync.</p>
+  </div>
+
+  <!-- REQUISITO OBLIGATORIO: LICENCIA ACTIVA -->
+  <div class="section danger">
+    <h2>2. Requisito Obligatorio: Licencia Activa a Eliminar</h2>
+    <p>Para evitar cancelaciones accidentales o no autorizadas de centros educativos, <strong>es obligatorio que la solicitud incluya el Código de Licencia Activa</strong> que se desea dar de baja.</p>
+    <p style="font-size: 14px; color: #991b1b; margin-bottom: 0;">
+      💡 <em>¿Dónde consultar tu licencia?</em> En el software iCade GT, ingresa al menú superior: <strong>Configuración Institucional &gt; Acerca de &gt; Licencia</strong> o consulta el correo con el que se emitió tu comprobante.
+    </p>
+  </div>
+
+  <!-- FORMULARIO DIRECTO -->
+  <div class="section">
+    <h2>3. Formulario de Solicitud de Baja y Borrado</h2>
+    <p>Completa el siguiente formulario para generar tu solicitud oficial de eliminación:</p>
+
+    <div class="form-box">
+      <form id="deleteForm" onsubmit="event.preventDefault(); submitDeleteRequest();">
+        <div class="form-group">
+          <label for="inputLicencia">Código de Licencia Activa a Eliminar <span class="req">*</span></label>
+          <input type="text" id="inputLicencia" placeholder="Ej: ICADE-XXXX-XXXX-XXXX" required>
+          <div class="form-help">Indica el código exacto de la licencia que será dada de baja.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputEmail">Correo Institucional o de Contacto <span class="req">*</span></label>
+          <input type="email" id="inputEmail" placeholder="direccion@colegio.edu.gt" required>
+          <div class="form-help">Recibirás aquí la notificación de confirmación de baja.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputNombre">Nombre del Establecimiento Educativo o Director</label>
+          <input type="text" id="inputNombre" placeholder="Colegio / Escuela / Instituto">
+        </div>
+
+        <div class="form-group">
+          <label for="inputMotivo">Motivo de la Baja (Opcional)</label>
+          <textarea id="inputMotivo" rows="3" placeholder="Fin de contrato, cierre de ciclo, cambio de administración, etc."></textarea>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 20px;">
+          <button type="submit" class="btn-delete-request">
+            ✉️ Enviar Solicitud por Correo
+          </button>
+          <button type="button" class="btn-copy-template" onclick="copyTemplate()">
+            📋 Copiar Formato al Portapapeles
+          </button>
+        </div>
+      </form>
+      <div id="copyNotice" style="display: none; margin-top: 14px; font-weight: 700; color: var(--verde); font-size: 14px;">
+        ✓ Formato copiado. Puedes pegarlo y enviarlo a: joseortiz@profetoolsgt.com
+      </div>
+    </div>
+  </div>
+
+  <!-- DATOS ELIMINADOS Y RETENIDOS -->
+  <div class="section info">
+    <h2>4. ¿Qué Datos se Eliminan?</h2>
+    <p>Al procesarse la solicitud, se borran inmediatamente de nuestros registros:</p>
+    <ul class="data-list">
+      <li>Código de licencia institucional</li>
+      <li>Registros de activación y equipos autorizados</li>
+      <li>Metadatos de conexión Cloud Sync</li>
+      <li>Registros de soporte técnico asociados</li>
+    </ul>
+
+    <h3 style="font-size: 16px; color: var(--azul-brand); margin-top: 20px; margin-bottom: 8px;">Plazo de Ejecución:</h3>
+    <p>La baja definitiva se procesa en un plazo no mayor a <strong>48 a 72 horas hábiles</strong> tras validar la titularidad de la licencia.</p>
+  </div>
+
+  <!-- DATOS LOCALES Y GOOGLE DRIVE -->
+  <div class="section warning">
+    <h2>5. Supresión de Datos Locales y en Google Drive</h2>
+    <p>Dado que iCade GT guarda las bases de datos de alumnos, notas y expedientes de forma <strong>local</strong> en tu equipo de cómputo y en tu propia cuenta institucional de Google Drive:</p>
+    <ol style="padding-left: 20px; line-height: 2; font-size: 15px;">
+      <li><strong>En tu computadora:</strong> Desinstala el software iCade GT y elimina manualmente la carpeta local de la base de datos de tu disco duro.</li>
+      <li><strong>En tu Google Drive:</strong> Elimina la carpeta de respaldos generada por el módulo Cloud Sync dentro de tu Drive institucional.</li>
+      <li><strong>Revocación de Permisos Google:</strong> Puedes revocar el acceso a Google Drive en: <a href="https://myaccount.google.com/permissions" target="_blank" style="color: var(--azul-brand); font-weight: 700; text-decoration: underline;">myaccount.google.com/permissions</a>.</li>
+    </ol>
+  </div>
+
+  <!-- CONTACTO -->
+  <div class="section">
+    <h2>6. Contacto y Soporte de Privacidad</h2>
+    <p>Para consultas directas sobre la eliminación de licencias o datos institucionales:</p>
+    <a href="mailto:joseortiz@profetoolsgt.com?subject=Solicitud%20de%20Eliminación%20de%20Licencia%20-%20iCade%20GT" class="contact-email">
+      ✉️ joseortiz@profetoolsgt.com
+    </a>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 iCade — ProfeTools GT. Todos los derechos reservados.</p>
+    <div class="dev">
+      <img src="../Desarrollador%20(2).png" alt="ProfeTools GT" class="dev-logo">
+      <span>Desarrollado por ProfeTools GT</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function submitDeleteRequest() {
+  const licencia = document.getElementById('inputLicencia').value.trim();
+  const email = document.getElementById('inputEmail').value.trim();
+  const nombre = document.getElementById('inputNombre').value.trim();
+  const motivo = document.getElementById('inputMotivo').value.trim();
+
+  if (!licencia || !email) {
+    alert("Por favor ingresa la Licencia Activa a eliminar y tu correo de contacto.");
+    return;
+  }
+
+  const subject = encodeURIComponent("Solicitud de Eliminación de Licencia y Datos: " + licencia);
+  let body = "SOLICITUD OFICIAL DE ELIMINACIÓN DE LICENCIA Y REGISTROS - iCADE GT\n\n";
+  body += "Por medio del presente correo, solicito formalmente la baja y eliminación de la siguiente licencia institucional:\n\n";
+  body += "• CÓDIGO DE LICENCIA ACTIVA A ELIMINAR: " + licencia + "\n";
+  body += "• CORREO DE CONTACTO: " + email + "\n";
+  if (nombre) body += "• ESTABLECIMIENTO / RESPONSABLE: " + nombre + "\n";
+  if (motivo) body += "• MOTIVO: " + motivo + "\n";
+  body += "\nConfirmo que deseo desvincular los equipos y dar de baja definitiva la licencia.";
+
+  const mailtoLink = "mailto:joseortiz@profetoolsgt.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+  window.location.href = mailtoLink;
+}
+
+function copyTemplate() {
+  const licencia = document.getElementById('inputLicencia').value.trim() || "[INGRESAR_AQUÍ_CÓDIGO_LICENCIA]";
+  const email = document.getElementById('inputEmail').value.trim() || "[CORREO_CONTACTO]";
+  const nombre = document.getElementById('inputNombre').value.trim() || "[ESTABLECIMIENTO_O_DIRECTOR]";
+  const motivo = document.getElementById('inputMotivo').value.trim() || "Baja voluntaria de licencia institucional";
+
+  let body = "Asunto: Solicitud de Eliminación de Licencia y Datos - " + licencia + "\n\n";
+  body += "Para: joseortiz@profetoolsgt.com\n\n";
+  body += "Por medio del presente correo, solicito la baja definitiva y eliminación de la siguiente licencia en sus servidores:\n\n";
+  body += "• CÓDIGO DE LICENCIA ACTIVA A ELIMINAR: " + licencia + "\n";
+  body += "• CORREO DE CONTACTO: " + email + "\n";
+  body += "• ESTABLECIMIENTO / RESPONSABLE: " + nombre + "\n";
+  body += "• MOTIVO: " + motivo + "\n";
+
+  navigator.clipboard.writeText(body).then(() => {
+    const notice = document.getElementById('copyNotice');
+    notice.style.display = 'block';
+    setTimeout(() => { notice.style.display = 'none'; }, 6000);
+  }).catch(() => {
+    alert("No se pudo copiar automáticamente. Por favor redacta tu correo indicando tu Licencia Activa.");
+  });
+}
+</script>
+
+</body>
+</html>
