@@ -581,6 +581,7 @@
         rel="noopener noreferrer"
         style="background: rgba(255, 179, 0, 0.15); color: #ffb300; border-color: rgba(255, 179, 0, 0.3);"><span
           class="icon">⭐</span> Comprar Licencia (Q175.00)</a>
+      <a href="Manual%20Control%20Docente%20GT.pdf" target="_blank" rel="noopener noreferrer"><span class="icon">📘</span> Manual de Usuario (PDF)</a>
       <a href="privacidad.html"><span class="icon">🔒</span> Política de Privacidad</a>
       <a href="terminos.html"><span class="icon">📄</span> Condiciones del Servicio</a>
       <a href="seguridad.html"><span class="icon">🛡️</span> Privacidad y Seguridad</a>
@@ -920,6 +921,21 @@
         desde Google Play incluye una prueba gratuita de 30 días. Para continuar usando todas las funciones sin
         restricciones, adquiere tu licencia anual en moneda local con entrega digital inmediata.</p>
 
+      <!-- AVISO DINÁMICO DE RENOVACIÓN (?renovar=CODIGO) -->
+      <div id="aviso-renovar-codigo"
+        style="display: none; background: rgba(255, 179, 0, 0.2); border: 1.5px solid #ffb300; border-radius: 12px; padding: 14px 18px; margin-top: 16px; color: #ffffff; font-size: 14px; line-height: 1.55;">
+        <div style="display: flex; align-items: flex-start; gap: 10px;">
+          <span style="font-size: 20px; line-height: 1.2;">🔄</span>
+          <div>
+            <strong style="color: #ffb300;">Renovación de licencia <code id="renovar-codigo-valor"
+                style="background: rgba(0,0,0,0.3); color: #fff; padding: 2px 8px; border-radius: 6px; font-size: 13.5px;"></code>:</strong>
+            Al completar tu pago en Recurrente, usa el <strong>mismo correo electrónico</strong> que aparece en
+            <strong>Menú → Mi Licencia</strong> dentro de la app para extender <strong>+365 días automáticamente</strong>
+            sin perder días ni volver a ingresar el código.
+          </div>
+        </div>
+      </div>
+
       <!-- TARJETA DE PRECIO Y PAGO RECURRENTE -->
       <div
         style="background: rgba(255,255,255,0.1); border-radius: 14px; padding: 24px; margin-top: 20px; border: 1px solid rgba(255,255,255,0.18);">
@@ -980,6 +996,21 @@
             style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #ffb300; color: #0a3880; font-weight: 800; text-decoration: none; padding: 16px 32px; border-radius: 12px; font-size: 17px; box-shadow: 0 4px 18px rgba(255,179,0,0.45); transition: transform 0.2s, box-shadow 0.2s;">
             <span>⭐</span> Adquirir Licencia Anual — Q175.00 →
           </a>
+        </div>
+
+        <!-- NOTA DE RENOVACIÓN -->
+        <div
+          style="background: rgba(76, 175, 80, 0.16); border-left: 4px solid #69f0ae; border-radius: 10px; padding: 14px 18px; margin-top: 18px; backdrop-filter: blur(4px);">
+          <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <span style="font-size: 22px; line-height: 1;">🔄</span>
+            <div style="font-size: 13.5px; line-height: 1.6; color: #f0f7ff;">
+              <strong style="color: #ffffff; font-size: 14.5px; display: block; margin-bottom: 4px;">¿Vas a renovar tu
+                licencia?</strong>
+              Al renovar, usa el <strong>mismo correo electrónico</strong> con el que activaste la app
+              (<strong>Menú → Mi Licencia</strong>) para extender <strong>+365 días automáticamente</strong> sin perder
+              días restantes y sin volver a ingresar el código.
+            </div>
+          </div>
         </div>
 
         <!-- AVISO IMPORTANTE DE DESPACHO (ANTI-SPAM) -->
@@ -1320,8 +1351,14 @@
           </a>
         </div>
         <p style="margin-top: 14px; font-size: 12px; color: rgba(255,255,255,0.5);">
-          Versión 2.0.4 · Windows 10/11 · Oficial en Microsoft Store (ID: 9NMP0CF5ZH22)
+          Versión 2.0.5 · Windows 10/11 · Oficial en Microsoft Store (ID: 9NMP0CF5ZH22)
         </p>
+        <div style="margin-top: 14px;">
+          <a href="Manual%20Control%20Docente%20GT.pdf" target="_blank" rel="noopener noreferrer"
+            style="display: inline-flex; align-items: center; gap: 8px; color: #90caf9; font-size: 13.5px; font-weight: 700; text-decoration: underline;">
+            <span>📘</span> Descargar Manual Completo de Usuario (PDF)
+          </a>
+        </div>
       </div>
     </div>
 
@@ -1414,6 +1451,27 @@
     </div>
 
   </div>
+  <script>
+    (function () {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const codigo = (params.get('renovar') || '').trim();
+        if (!codigo) return;
+        const aviso = document.getElementById('aviso-renovar-codigo');
+        const valor = document.getElementById('renovar-codigo-valor');
+        const seccion = document.getElementById('licencia');
+        if (aviso && valor) {
+          valor.textContent = codigo;
+          aviso.style.display = 'block';
+        }
+        if (seccion) {
+          setTimeout(function () {
+            seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 150);
+        }
+      } catch (e) { }
+    })();
+  </script>
 </body>
 
 </html>
