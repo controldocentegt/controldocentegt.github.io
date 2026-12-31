@@ -393,7 +393,7 @@ body {
         </div>
       </form>
       <div id="copyNotice" style="display:none; color:var(--verde); font-size:12px; margin-top:10px; font-weight:700;">
-        ✓ Datos copiados. Puedes enviarlos a: joseortiz@profetoolsgt.com
+        ✓ Datos copiados. Puedes enviarlos a: profetoolsgt@gmail.com
       </div>
     </div>
   </div>
@@ -424,14 +424,14 @@ function submitDelete() {
   if (nom) body += "• NOMBRE / COLEGIO: " + nom + "\n";
   body += "\nSolicito la baja de la licencia activa y borrado de registros.";
 
-  window.location.href = "mailto:joseortiz@profetoolsgt.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+  window.location.href = "mailto:profetoolsgt@gmail.com?subject=" + subject + "&body=" + encodeURIComponent(body);
 }
 
 function copyTemplate() {
   const lic = document.getElementById('inputLicencia').value.trim() || "[CÓDIGO_LICENCIA]";
   const mail = document.getElementById('inputEmail').value.trim() || "[TU_CORREO]";
   let body = "Asunto: Solicitud de Eliminación de Licencia - RubriMaker: " + lic + "\n\n";
-  body += "Para: joseortiz@profetoolsgt.com\n\n";
+  body += "Para: profetoolsgt@gmail.com\n\n";
   body += "• LICENCIA ACTIVA A ELIMINAR: " + lic + "\n";
   body += "• CORREO: " + mail + "\n";
   navigator.clipboard.writeText(body).then(() => {
