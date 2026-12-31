@@ -389,13 +389,13 @@ body {
 <div class="sidebar">
   <div class="sidebar-brand">
     <img src="../icade-icon.png" alt="iCade GT">
-    <h2>iCade</h2>
+    <h2>iCade GT</h2>
   </div>
-  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares.</p>
+  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares · v1.0</p>
   <p class="menu-label">Navegación</p>
   <nav class="menu">
     <a href="index.html"><span class="icon">🏠</span> Inicio</a>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="comprar"><span class="icon">⭐</span> Solicitar Demo / Precio</a>
+    <a href="index.html#licencia" class="comprar"><span class="icon">⭐</span> Licencia Anual (Q900)</a>
     <a href="privacidad.html"><span class="icon">🔒</span> Política de Privacidad</a>
     <a href="terminos.html"><span class="icon">📄</span> Términos de Uso</a>
     <a href="seguridad.html"><span class="icon">🛡️</span> Seguridad y Google</a>
@@ -432,53 +432,53 @@ body {
     <img src="../icade-icon.png" alt="Logo iCade GT" class="app-logo">
     <div class="hero-text">
       <h1>Eliminación de Cuenta y Licencia Institucional</h1>
-      <span class="badge">Google API & Data Privacy Policy · Mayo 2026</span>
+      <span class="badge">Google Play &amp; Data Privacy Policy · Diciembre 2026 · v1.0</span>
     </div>
   </div>
 
   <!-- MODELO DE IDENTIFICACIÓN Y CUENTA -->
   <div class="section">
-    <h2>1. Modelo de Licenciamiento y Datos</h2>
-    <p><strong>iCade GT</strong> es un software de escritorio para la administración y control escolar integral. Opera principalmente bajo un modelo <em>local e institucional</em> mediante un <strong>Código de Licencia Activa</strong> asignado al establecimiento o usuario autorizado.</p>
-    <p>La solicitud de eliminación implica la desactivación y baja irrevocable de dicha licencia en nuestros servidores de validación, así como la cancelación definitiva de los permisos y metadatos de sincronización Cloud Sync.</p>
+    <h2>1. Modelo de Licenciamiento y Propiedad de Datos</h2>
+    <p><strong>iCade GT</strong> es una <strong>aplicación multiplataforma para Windows 10/11 y Android</strong> que opera 100% de forma local y sincroniza opcionalmente mediante un servidor privado de Google Apps Script y Google Drive configurado directamente por cada centro educativo.</p>
+    <p><strong>ProfeTools GT no almacena expedientes, fotos, calificaciones ni archivos escolares.</strong> El único registro gestionado en el servidor de licencias de ProfeTools GT es la clave de licencia institucional, el correo del comprador, la fecha de expiración y el conteo anónimo de equipos vinculados (máximo 8).</p>
   </div>
 
-  <!-- REQUISITO OBLIGATORIO: LICENCIA ACTIVA -->
+  <!-- REQUISITO OBLIGATORIO: LICENCIA O CORREO -->
   <div class="section danger">
-    <h2>2. Requisito Obligatorio: Licencia Activa a Eliminar</h2>
-    <p>Para evitar cancelaciones accidentales o no autorizadas de centros educativos, <strong>es obligatorio que la solicitud incluya el Código de Licencia Activa</strong> que se desea dar de baja.</p>
+    <h2>2. Requisito de Validación: Clave de Licencia o Correo de Compra</h2>
+    <p>Para procesar la baja definitiva de tu licencia y correo en el servidor de licencias de ProfeTools GT, debes proporcionar tu <strong>Clave de Licencia</strong> o el <strong>Correo de Compra</strong> registrado.</p>
     <p style="font-size: 14px; color: #991b1b; margin-bottom: 0;">
-      💡 <em>¿Dónde consultar tu licencia?</em> En el software iCade GT, ingresa al menú superior: <strong>Configuración Institucional &gt; Acerca de &gt; Licencia</strong> o consulta el correo con el que se emitió tu comprobante.
+      💡 <em>¿Dónde consultar tu licencia?</em> Dentro de iCade GT (Windows o Android), abre la sección de <strong>Licencia / Configuración</strong> o revisa el correo de confirmación de compra.
     </p>
   </div>
 
   <!-- FORMULARIO DIRECTO -->
   <div class="section">
-    <h2>3. Formulario de Solicitud de Baja y Borrado</h2>
+    <h2>3. Formulario de Solicitud de Baja en Servidor de Licencias</h2>
     <p>Completa el siguiente formulario para generar tu solicitud oficial de eliminación:</p>
 
     <div class="form-box">
       <form id="deleteForm" onsubmit="event.preventDefault(); submitDeleteRequest();">
         <div class="form-group">
-          <label for="inputLicencia">Código de Licencia Activa a Eliminar <span class="req">*</span></label>
-          <input type="text" id="inputLicencia" placeholder="Ej: ICADE-XXXX-XXXX-XXXX" required>
-          <div class="form-help">Indica el código exacto de la licencia que será dada de baja.</div>
+          <label for="inputLicencia">Clave de Licencia (si la tienes a mano)</label>
+          <input type="text" id="inputLicencia" placeholder="Ej: ICADE-XXXX-XXXX-XXXX">
+          <div class="form-help">Puedes indicar tu clave de licencia, tu correo de compra o ambos.</div>
         </div>
 
         <div class="form-group">
-          <label for="inputEmail">Correo Institucional o de Contacto <span class="req">*</span></label>
+          <label for="inputEmail">Correo Electrónico de Compra o Contacto <span class="req">*</span></label>
           <input type="email" id="inputEmail" placeholder="direccion@colegio.edu.gt" required>
-          <div class="form-help">Recibirás aquí la notificación de confirmación de baja.</div>
+          <div class="form-help">Se usará para ubicar tu registro y enviarte la confirmación de baja.</div>
         </div>
 
         <div class="form-group">
-          <label for="inputNombre">Nombre del Establecimiento Educativo o Director</label>
+          <label for="inputNombre">Nombre del Establecimiento Educativo o Responsable</label>
           <input type="text" id="inputNombre" placeholder="Colegio / Escuela / Instituto">
         </div>
 
         <div class="form-group">
           <label for="inputMotivo">Motivo de la Baja (Opcional)</label>
-          <textarea id="inputMotivo" rows="3" placeholder="Fin de contrato, cierre de ciclo, cambio de administración, etc."></textarea>
+          <textarea id="inputMotivo" rows="3" placeholder="Fin de ciclo, cambio de administración, baja voluntaria, etc."></textarea>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 20px;">
@@ -491,34 +491,34 @@ body {
         </div>
       </form>
       <div id="copyNotice" style="display: none; margin-top: 14px; font-weight: 700; color: var(--verde); font-size: 14px;">
-        ✓ Formato copiado. Puedes pegarlo y enviarlo a: joseortiz@profetoolsgt.com
+        ✓ Formato copiado. Puedes pegarlo y enviarlo a: profetoolsgt@gmail.com
       </div>
     </div>
   </div>
 
   <!-- DATOS ELIMINADOS Y RETENIDOS -->
   <div class="section info">
-    <h2>4. ¿Qué Datos se Eliminan?</h2>
-    <p>Al procesarse la solicitud, se borran inmediatamente de nuestros registros:</p>
+    <h2>4. ¿Qué Datos se Eliminan del Servidor de Licencias?</h2>
+    <p>Al procesarse la solicitud, se eliminan definitivamente de nuestros registros:</p>
     <ul class="data-list">
-      <li>Código de licencia institucional</li>
-      <li>Registros de activación y equipos autorizados</li>
-      <li>Metadatos de conexión Cloud Sync</li>
-      <li>Registros de soporte técnico asociados</li>
+      <li>Clave de licencia institucional</li>
+      <li>Correo del comprador registrado</li>
+      <li>Fecha de expiración de la licencia</li>
+      <li>Conteo anónimo de equipos vinculados (máx. 8)</li>
     </ul>
 
     <h3 style="font-size: 16px; color: var(--azul-brand); margin-top: 20px; margin-bottom: 8px;">Plazo de Ejecución:</h3>
-    <p>La baja definitiva se procesa en un plazo no mayor a <strong>48 a 72 horas hábiles</strong> tras validar la titularidad de la licencia.</p>
+    <p>La baja definitiva se procesa en un plazo no mayor a <strong>48 a 72 horas hábiles</strong> tras validar la titularidad.</p>
   </div>
 
   <!-- DATOS LOCALES Y GOOGLE DRIVE -->
   <div class="section warning">
-    <h2>5. Supresión de Datos Locales y en Google Drive</h2>
-    <p>Dado que iCade GT guarda las bases de datos de alumnos, notas y expedientes de forma <strong>local</strong> en tu equipo de cómputo y en tu propia cuenta institucional de Google Drive:</p>
+    <h2>5. Supresión de Datos Locales y de Google Drive (Control Directo)</h2>
+    <p>Los expedientes, fotos, notas y respaldos pertenecen al centro educativo y pueden eliminarse <strong>en cualquier momento</strong> sin depender de ProfeTools GT:</p>
     <ol style="padding-left: 20px; line-height: 2; font-size: 15px;">
-      <li><strong>En tu computadora:</strong> Desinstala el software iCade GT y elimina manualmente la carpeta local de la base de datos de tu disco duro.</li>
-      <li><strong>En tu Google Drive:</strong> Elimina la carpeta de respaldos generada por el módulo Cloud Sync dentro de tu Drive institucional.</li>
-      <li><strong>Revocación de Permisos Google:</strong> Puedes revocar el acceso a Google Drive en: <a href="https://myaccount.google.com/permissions" target="_blank" style="color: var(--azul-brand); font-weight: 700; text-decoration: underline;">myaccount.google.com/permissions</a>.</li>
+      <li><strong>En Windows y Android:</strong> Desinstala iCade GT o borra los datos locales de la aplicación desde tus dispositivos.</li>
+      <li><strong>En tu Google Drive / Apps Script:</strong> Elimina los archivos de respaldo y el proyecto privado de Google Apps Script desde tu propia cuenta institucional de Google.</li>
+      <li><strong>Revocación de permisos de Google:</strong> Si deseas revocar accesos en tu cuenta, visita <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" style="color: var(--azul-brand); font-weight: 700; text-decoration: underline;">myaccount.google.com/permissions</a>.</li>
     </ol>
   </div>
 
@@ -526,13 +526,18 @@ body {
   <div class="section">
     <h2>6. Contacto y Soporte de Privacidad</h2>
     <p>Para consultas directas sobre la eliminación de licencias o datos institucionales:</p>
-    <a href="mailto:joseortiz@profetoolsgt.com?subject=Solicitud%20de%20Eliminación%20de%20Licencia%20-%20iCade%20GT" class="contact-email">
-      ✉️ joseortiz@profetoolsgt.com
-    </a>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <a href="mailto:profetoolsgt@gmail.com?subject=Solicitud%20de%20Eliminaci%C3%B3n%20de%20Licencia%20-%20iCade%20GT" class="contact-email">
+        ✉️ profetoolsgt@gmail.com
+      </a>
+      <a href="mailto:joseortiz@profetoolsgt.com?subject=Solicitud%20de%20Eliminaci%C3%B3n%20de%20Licencia%20-%20iCade%20GT" class="contact-email">
+        ✉️ joseortiz@profetoolsgt.com
+      </a>
+    </div>
   </div>
 
   <div class="footer">
-    <p>© 2026 iCade — ProfeTools GT. Todos los derechos reservados.</p>
+    <p>© 2026 iCade GT — ProfeTools GT. Todos los derechos reservados.</p>
     <div class="dev">
       <img src="../Desarrollador%20(2).png" alt="ProfeTools GT" class="dev-logo">
       <span>Desarrollado por ProfeTools GT</span>
@@ -548,35 +553,36 @@ function submitDeleteRequest() {
   const nombre = document.getElementById('inputNombre').value.trim();
   const motivo = document.getElementById('inputMotivo').value.trim();
 
-  if (!licencia || !email) {
-    alert("Por favor ingresa la Licencia Activa a eliminar y tu correo de contacto.");
+  if (!licencia && !email) {
+    alert("Por favor ingresa tu Clave de Licencia o tu Correo de Compra.");
     return;
   }
 
-  const subject = encodeURIComponent("Solicitud de Eliminación de Licencia y Datos: " + licencia);
+  const ref = licencia || email;
+  const subject = encodeURIComponent("Solicitud de Eliminación de Licencia y Datos - iCade GT (" + ref + ")");
   let body = "SOLICITUD OFICIAL DE ELIMINACIÓN DE LICENCIA Y REGISTROS - iCADE GT\n\n";
-  body += "Por medio del presente correo, solicito formalmente la baja y eliminación de la siguiente licencia institucional:\n\n";
-  body += "• CÓDIGO DE LICENCIA ACTIVA A ELIMINAR: " + licencia + "\n";
-  body += "• CORREO DE CONTACTO: " + email + "\n";
+  body += "Por medio del presente correo, solicito formalmente la baja y eliminación de la siguiente licencia institucional en el servidor de licencias de ProfeTools GT:\n\n";
+  if (licencia) body += "• CLAVE DE LICENCIA: " + licencia + "\n";
+  if (email) body += "• CORREO DE COMPRA / CONTACTO: " + email + "\n";
   if (nombre) body += "• ESTABLECIMIENTO / RESPONSABLE: " + nombre + "\n";
   if (motivo) body += "• MOTIVO: " + motivo + "\n";
   body += "\nConfirmo que deseo desvincular los equipos y dar de baja definitiva la licencia.";
 
-  const mailtoLink = "mailto:joseortiz@profetoolsgt.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+  const mailtoLink = "mailto:profetoolsgt@gmail.com?subject=" + subject + "&body=" + encodeURIComponent(body);
   window.location.href = mailtoLink;
 }
 
 function copyTemplate() {
-  const licencia = document.getElementById('inputLicencia').value.trim() || "[INGRESAR_AQUÍ_CÓDIGO_LICENCIA]";
-  const email = document.getElementById('inputEmail').value.trim() || "[CORREO_CONTACTO]";
-  const nombre = document.getElementById('inputNombre').value.trim() || "[ESTABLECIMIENTO_O_DIRECTOR]";
+  const licencia = document.getElementById('inputLicencia').value.trim() || "[OPCIONAL_SI_INDICAS_CORREO_DE_COMPRA]";
+  const email = document.getElementById('inputEmail').value.trim() || "[CORREO_DE_COMPRA]";
+  const nombre = document.getElementById('inputNombre').value.trim() || "[ESTABLECIMIENTO_O_RESPONSABLE]";
   const motivo = document.getElementById('inputMotivo').value.trim() || "Baja voluntaria de licencia institucional";
 
-  let body = "Asunto: Solicitud de Eliminación de Licencia y Datos - " + licencia + "\n\n";
-  body += "Para: joseortiz@profetoolsgt.com\n\n";
-  body += "Por medio del presente correo, solicito la baja definitiva y eliminación de la siguiente licencia en sus servidores:\n\n";
-  body += "• CÓDIGO DE LICENCIA ACTIVA A ELIMINAR: " + licencia + "\n";
-  body += "• CORREO DE CONTACTO: " + email + "\n";
+  let body = "Asunto: Solicitud de Eliminación de Licencia y Datos - iCade GT\n\n";
+  body += "Para: profetoolsgt@gmail.com\n\n";
+  body += "Por medio del presente correo, solicito la baja definitiva y eliminación de la siguiente licencia en el servidor de licencias de ProfeTools GT:\n\n";
+  body += "• CLAVE DE LICENCIA: " + licencia + "\n";
+  body += "• CORREO DE COMPRA / CONTACTO: " + email + "\n";
   body += "• ESTABLECIMIENTO / RESPONSABLE: " + nombre + "\n";
   body += "• MOTIVO: " + motivo + "\n";
 

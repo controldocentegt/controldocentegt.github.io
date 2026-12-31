@@ -168,13 +168,13 @@ body {
 <div class="sidebar">
   <div class="sidebar-brand">
     <img src="../icade-icon.png" alt="iCade GT">
-    <h2>iCade</h2>
+    <h2>iCade GT</h2>
   </div>
-  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares.</p>
+  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares · v1.0</p>
   <p class="menu-label">Navegación</p>
   <nav class="menu">
     <a href="index.html"><span class="icon">🏠</span> Inicio</a>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="comprar"><span class="icon">⭐</span> Solicitar Demo / Precio</a>
+    <a href="index.html#licencia" class="comprar"><span class="icon">⭐</span> Licencia Anual (Q900)</a>
     <a href="privacidad.html"><span class="icon">🔒</span> Política de Privacidad</a>
     <a href="terminos.html"><span class="icon">📄</span> Términos de Uso</a>
     <a href="seguridad.html" class="active"><span class="icon">🛡️</span> Seguridad y Google</a>
@@ -211,69 +211,69 @@ body {
     <img src="../icade-icon.png" alt="Logo App" class="app-logo">
     <div class="hero-text">
       <h1>Seguridad y Controles de Google</h1>
-      <span class="badge">🗓 Última actualización: Mayo 2026</span>
+      <span class="badge">🗓 Última actualización: Diciembre 2026 · v1.0</span>
     </div>
   </div>
 
   <!-- PILARES DE SEGURIDAD -->
   <div class="section">
-    <h2>Pilares de Seguridad</h2>
-    <p>La seguridad de tu información académica es la base sobre la que se construyó iCade. Estos son los principios que guían cada decisión técnica de la plataforma:</p>
+    <h2>Pilares de Seguridad en iCade GT</h2>
+    <p><strong>iCade GT</strong> es una aplicación multiplataforma para <strong>Windows 10/11 y Android</strong> diseñada con privacidad por defecto y control total para cada centro educativo:</p>
     <div class="pillars-grid">
       <div class="pillar-card">
         <div class="pillar-icon">🏠</div>
-        <h3>Datos Locales Primero</h3>
-        <p>Tu base de datos reside en tu propio equipo. Sin conexión a internet, el software sigue funcionando, garantizando velocidad y privacidad.</p>
+        <h3>100% Offline Primero</h3>
+        <p>Tu base de datos SQLite reside en tus propios dispositivos Windows y Android, con respaldos portables en formato JSON.</p>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🔐</div>
-        <h3>Permisos Mínimos</h3>
-        <p>Solo se solicitan los permisos estrictamente necesarios para cada función. Ningún acceso innecesario a servicios externos.</p>
+        <div class="pillar-icon">👥</div>
+        <h3>Roles, Permisos y OTP</h3>
+        <p>Control de acceso por roles (Administrador, Coordinador, Docente/Secretaría) y recuperación de contraseña por código OTP al correo.</p>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🔄</div>
-        <h3>Sincronización Segura</h3>
-        <p>El módulo Cloud Sync cifra los datos en tránsito y trabaja exclusivamente dentro de tu espacio personal de Google Drive.</p>
+        <div class="pillar-icon">☁️</div>
+        <h3>Cloud Sync Privado</h3>
+        <p>Sincroniza hasta 8 equipos mediante el propio Google Apps Script y Google Drive configurado directamente por tu centro educativo.</p>
       </div>
       <div class="pillar-card">
-        <div class="pillar-icon">🧩</div>
-        <h3>Sin Terceros</h3>
-        <p>No integramos servicios de publicidad ni análisis de comportamiento. La única conexión externa es con Google Drive.</p>
+        <div class="pillar-icon">🔑</div>
+        <h3>Licencias Mínimas</h3>
+        <p>El servidor de ProfeTools GT solo valida la clave institucional, correo del comprador, fecha de expiración y conteo anónimo de equipos (máx. 8).</p>
       </div>
       <div class="pillar-card">
         <div class="pillar-icon">🛑</div>
-        <h3>Sin Venta de Datos</h3>
-        <p>Los datos académicos de tus estudiantes jamás son vendidos ni compartidos por ProfeTools GT o terceros.</p>
+        <h3>Cero Acceso a Datos Escolares</h3>
+        <p>ProfeTools GT no almacena, accede, visualiza ni comercializa expedientes, fotos, fichas médicas ni calificaciones.</p>
       </div>
       <div class="pillar-card">
         <div class="pillar-icon">♻️</div>
-        <h3>Control del Usuario</h3>
-        <p>El usuario puede exportar o eliminar sus datos en cualquier momento. La información queda bajo control del establecimiento.</p>
+        <h3>Propiedad Total del Colegio</h3>
+        <p>El establecimiento puede exportar, respaldar o eliminar sus datos locales y de Google Drive en cualquier momento.</p>
       </div>
     </div>
   </div>
 
   <!-- DECLARACIÓN GOOGLE -->
   <div class="section google">
-    <h2>Declaración de Uso de Servicios de Google API</h2>
-    <p>El módulo <strong>Cloud Sync</strong> de iCade puede integrar los servicios de Google Drive API para habilitar la funcionalidad de respaldo y sincronización institucional entre dispositivos.</p>
+    <h2>Arquitectura Privada con Google Apps Script y Google Drive</h2>
+    <p>El módulo opcional <strong>Cloud Sync</strong> de <strong>iCade GT</strong> opera mediante un <strong>servidor privado de Google Apps Script y Google Drive creado y administrado directamente por cada centro educativo</strong>.</p>
 
     <div class="scope-row">
-      <p style="font-weight:700; font-size:15px; color:var(--texto); margin:0;">Alcance (Scope) solicitado:</p>
-      <span class="scope-tag">🔑 drive.metadata.readonly</span>
+      <p style="font-weight:700; font-size:15px; color:var(--texto); margin:0;">¿Cómo protege tu privacidad este diseño?</p>
+      <span class="scope-tag">🔒 Infraestructura 100% Propia del Establecimiento</span>
       <p class="scope-desc">
-        <strong>¿Para qué se usa?</strong> Este permiso permite leer exclusivamente los <em>metadatos</em> (nombre, fecha de modificación, tamaño) de los archivos de respaldo académico almacenados por el propio usuario en su Google Drive. No se lee, descarga ni modifica el contenido de ningún archivo.
+        <strong>Sin servidores centrales de ProfeTools GT para datos académicos:</strong> Los respaldos sincronizados, los expedientes, las fotografías y las transferencias de notas desde Mini-Apps o Control Docente GT viajan exclusivamente entre los dispositivos autorizados del colegio y el Google Drive propio del establecimiento.
       </p>
       <p class="scope-desc" style="margin:0;">
-        <strong>¿Por qué es necesario?</strong> Al sincronizar entre múltiples equipos, el sistema necesita saber qué copia del registro escolar es la más reciente para evitar conflictos. La marca de tiempo del archivo de respaldo resuelve esto sin necesidad de acceder al contenido.
+        <strong>Sincronización multiplataforma segura:</strong> Hasta 8 equipos combinando Windows 10/11 y Android se mantienen sincronizados bajo control exclusivo de la administración escolar.
       </p>
     </div>
 
     <div class="compliance-badge">
       <span class="check">✅</span>
       <p>
-        El uso y la transferencia de la información recibida de las APIs de Google por parte de iCade se adhiere en todo momento a la
-        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Política de Datos del Usuario de los Servicios de Google API</a>,
+        Toda integración de iCade GT con servicios de Google respeta la
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Política de Datos del Usuario de los Servicios de Google API</a>,
         incluyendo sus requisitos de <strong>Uso Limitado (Limited Use Requirements)</strong>.
       </p>
     </div>
@@ -281,34 +281,30 @@ body {
 
   <!-- QUÉ NO HACEMOS -->
   <div class="section info">
-    <h2>Lo Que iCade NUNCA Hará</h2>
-    <p>Con el objetivo de ser 100% transparentes, aquí enumeramos explícitamente las acciones que <strong>jamás</strong> realizará iCade con los datos del usuario o su cuenta de Google:</p>
+    <h2>Lo Que iCade GT NUNCA Hará</h2>
+    <p>Con el objetivo de ser 100% transparentes, enumeramos explícitamente las acciones que <strong>jamás</strong> realizará iCade GT ni ProfeTools GT:</p>
     <ul class="data-list">
-      <li>No leerá, copiará ni descargará archivos personales de Google Drive ajenos al respaldo de la app.</li>
-      <li>No transmitirá información académica (notas, estudiantes) a los servidores de ProfeTools GT.</li>
-      <li>No utilizará los datos del usuario para entrenar modelos de IA, publicidad ni investigación de mercado.</li>
-      <li>No solicitará acceso a Calendar, Gmail, Contacts ni ningún servicio no declarado explícitamente.</li>
-      <li>No almacenará las credenciales de acceso fuera de los mecanismos seguros del sistema operativo.</li>
-      <li>No compartirá datos con terceros bajo ninguna modalidad comercial o publicitaria.</li>
+      <li>No almacenará, leerá ni copiará expedientes, fotos, fichas médicas ni notas en servidores de ProfeTools GT.</li>
+      <li>No accederá a archivos personales de Google Drive ajenos a la configuración privada del establecimiento.</li>
+      <li>No utilizará los datos educativos para entrenar modelos de IA, publicidad ni análisis comercial.</li>
+      <li>No solicitará tarjeta de crédito ni registro obligatorio para la prueba gratuita de 30 días.</li>
+      <li>No compartirá ni venderá datos de licencias o usuarios con terceros bajo ninguna modalidad.</li>
+      <li>No impedirá que el centro educativo exporte o elimine sus propios respaldos locales o de Drive.</li>
     </ul>
-  </div>
-
-  <!-- ACTUALIZACIÓN DE PERMISOS -->
-  <div class="section">
-    <h2>Actualización de Permisos</h2>
-    <p>Si en futuras versiones de iCade se requiriera un nuevo permiso de acceso a Google, dicho permiso será documentado previamente en este sitio web y declarado explícitamente durante la solicitud de autorización, siempre sujeto a la aprobación activa del usuario.</p>
-    <p>Para revocar el acceso de iCade a tu cuenta de Google en cualquier momento, visita: <a href="https://myaccount.google.com/permissions" target="_blank" style="color:var(--acento); font-weight:700;">myaccount.google.com/permissions</a></p>
   </div>
 
   <!-- CONTACTO -->
   <div class="section">
     <h2>Reportar una Vulnerabilidad</h2>
-    <p>Si encuentras algún comportamiento sospechoso, falla de seguridad o incidencia relacionada con la privacidad en iCade, por favor repórtalo de inmediato. Tomaremos acción con máxima prioridad.</p>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">✉️ joseortiz@profetoolsgt.com</a>
+    <p>Si encuentras algún comportamiento sospechoso, falla de seguridad o incidencia relacionada con la privacidad en iCade GT, repórtalo de inmediato:</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <a href="mailto:profetoolsgt@gmail.com" class="contact-email">✉️ profetoolsgt@gmail.com</a>
+      <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">✉️ joseortiz@profetoolsgt.com</a>
+    </div>
   </div>
 
   <div class="footer">
-    <p>© 2026 iCade — ProfeTools GT. Todos los derechos reservados.</p>
+    <p>© 2026 iCade GT — ProfeTools GT. Todos los derechos reservados.</p>
     <div class="dev">
       <img src="../Desarrollador (2).png" alt="ProfeTools GT" class="dev-logo">
       <span>Desarrollado por ProfeTools GT</span>

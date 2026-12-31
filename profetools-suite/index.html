@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>iCade | Gestión Escolar Integral</title>
-<meta name="description" content="iCade es un software de escritorio integral para la gestión escolar: expedientes, calificaciones, asistencia, reportes PDF y sincronización en la nube. Información y Control Administrativo de Datos Escolares.">
+<title>iCade GT (v1.0) | Gestión Escolar Integral — Windows y Android</title>
+<meta name="description" content="iCade GT es la aplicación multiplataforma (Windows 10/11 y Android) de gestión escolar integral desarrollada por ProfeTools GT: expedientes, calificaciones, asistencia, Mini-Apps docentes, comisiones, PDFs MINEDUC y Cloud Sync privado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Merriweather+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -495,6 +495,217 @@ body {
   object-fit: cover;
 }
 
+/* ── VIDEO Y GALERÍA 16:9 ────────────────── */
+
+.promo-video-wrap {
+  margin-top: 18px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #062119;
+  box-shadow: 0 10px 30px rgba(6, 78, 59, 0.22);
+  border: 1.5px solid rgba(16, 185, 129, 0.25);
+}
+
+.promo-video-wrap video {
+  width: 100%;
+  display: block;
+  max-height: 520px;
+  background: #062119;
+}
+
+.gallery-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-top: 20px;
+  background: #0b241d;
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 8px 28px rgba(6, 78, 59, 0.18);
+  border: 1.5px solid #d1e7dd;
+}
+
+.gallery-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.4s ease-in-out;
+}
+
+.gallery-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0b241d;
+}
+
+.gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 18px;
+  background: linear-gradient(transparent, rgba(6, 33, 25, 0.88));
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.gallery-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(6, 95, 70, 0.82);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s;
+}
+
+.gallery-btn:hover { background: #065f46; }
+.gallery-btn.prev { left: 10px; }
+.gallery-btn.next { right: 10px; }
+
+.gallery-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.gallery-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.gallery-dot.active {
+  background: #065f46;
+  transform: scale(1.3);
+}
+
+.gallery-counter {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--texto-suave);
+  font-weight: 700;
+}
+
+#icade-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  cursor: zoom-out;
+}
+
+#icade-lightbox.active { display: flex; }
+
+#icade-lightbox img {
+  max-width: 94%;
+  max-height: 92%;
+  border-radius: 12px;
+  box-shadow: 0 12px 44px rgba(0, 0, 0, 0.6);
+  object-fit: contain;
+}
+
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.platform-card {
+  background: #f8fafc;
+  border: 1.5px solid #d1e7dd;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.platform-card h3 {
+  font-family: 'Merriweather Sans', sans-serif;
+  font-size: 16px;
+  color: #065f46;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.platform-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--texto-suave);
+  margin-bottom: 0;
+}
+
+.price-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.price-amount {
+  font-family: 'Merriweather Sans', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  color: #fbbf24;
+  line-height: 1;
+}
+
+.price-period {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 700;
+}
+
+.trial-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.25);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  color: #d1fae5;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 /* ── RESPONSIVE ───────────────────────────── */
 
 @media(max-width:900px) {
@@ -530,18 +741,20 @@ body {
 
   <div class="sidebar-brand">
     <img src="../icade-icon.png" alt="iCade GT">
-    <h2>iCade</h2>
+    <h2>iCade GT</h2>
   </div>
 
-  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares.</p>
+  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares · v1.0</p>
 
   <p class="menu-label">Navegación</p>
 
   <nav class="menu">
     <a href="index.html" class="active"><span class="icon">🏠</span> Inicio</a>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="comprar"><span class="icon">⭐</span> Solicitar Demo / Precio</a>
-    <a href="#" style="margin-bottom: 5px; background: rgba(16, 185, 129, 0.15); color: #10b981; border-color: rgba(16, 185, 129, 0.3);">
-      <span class="icon">💻</span> Versión para PC
+    <a href="#licencia" class="comprar"><span class="icon">⭐</span> Licencia Anual (Q900)</a>
+    <a href="#funcionalidades"><span class="icon">✨</span> Características</a>
+    <a href="#galeria"><span class="icon">🎬</span> Video y Capturas</a>
+    <a href="#descargas" style="margin-bottom: 5px; background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.35);">
+      <span class="icon">⬇️</span> Windows y Android
     </a>
     <a href="privacidad.html"><span class="icon">🔒</span> Política de Privacidad</a>
     <a href="terminos.html"><span class="icon">📄</span> Términos de Uso</a>
@@ -549,7 +762,7 @@ body {
     <a href="eliminacion-datos.html"><span class="icon">🗑️</span> Eliminación de Datos</a>
     <a href="../control/index.html"><span class="icon">📱</span> Control Docente GT</a>
     <a href="../rubrimaker/index.html"><span class="icon">📋</span> RubriMaker</a>
-    <a href="https://www.youtube.com/channel/UC_sn7XLc_RhnosidaP3kbAQ" target="_blank"><span class="icon">▶️</span> Canal de YouTube</a>
+    <a href="https://www.youtube.com/channel/UC_sn7XLc_RhnosidaP3kbAQ" target="_blank" rel="noopener noreferrer"><span class="icon">▶️</span> Canal de YouTube</a>
     <a href="../index.html" style="margin-top: 5px;"><span class="icon">⬅️</span> Volver al Hub</a>
   </nav>
 
@@ -562,203 +775,308 @@ body {
 
 <!-- CONTENIDO PRINCIPAL -->
 <div class="main">
-  <!-- BANNER EN DESARROLLO -->
-  <div style="background: rgba(255, 179, 0, 0.1); border-left: 5px solid #ffb300; padding: 20px; border-radius: 12px; margin-bottom: 25px; box-shadow: var(--sombra); display: flex; align-items: center; gap: 15px;">
-    <div style="font-size: 30px;">🚧</div>
-    <div>
-      <h3 style="color: #bf360c; margin-bottom: 5px; font-family: 'Merriweather Sans', sans-serif;">Software en Desarrollo</h3>
-      <p style="color: #92400e; font-size: 15px;">iCade se encuentra actualmente en fase de programación y pruebas. Las funciones descritas en esta página estarán disponibles muy pronto. <strong>¡Mantente atento a su próxima publicación!</strong></p>
-    </div>
-  </div>
 
   <!-- HERO -->
   <div class="hero">
     <img src="../icade-icon.png" alt="Logo iCade GT" class="app-logo">
     <div class="hero-text">
-      <h1>iCade GT</h1>
-      <p><strong>Información y Control Administrativo de Datos Escolares.</strong> La solución definitiva para la gestión escolar. Software de escritorio integral diseñado para directores, coordinadores y docentes que quieren administrar todo el ciclo escolar desde un solo lugar.</p>
-      <div class="hero-badges" style="margin-bottom: 15px;">
-        <span class="hbadge verde">🖥️ Software de Escritorio</span>
-        <span class="hbadge azul">📋 Formato MINEDUC</span>
-        <span class="hbadge gold">☁️ Cloud Sync</span>
-        <span class="hbadge verde">🔌 Sin internet constante</span>
+      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px;">
+        <h1 style="margin: 0;">iCade GT</h1>
+        <span style="background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px;">v1.0 · Producción</span>
       </div>
-      <div style="display: flex; gap: 15px; flex-wrap: wrap;">
-        <a href="#version-pc" style="background: #065f46; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px;"><span style="font-size: 18px;">💻</span> Versión para PC</a>
+      <p><strong>Información y Control Administrativo de Datos Escolares.</strong> Plataforma multiplataforma para <strong>Windows 10/11</strong> y <strong>Android</strong> diseñada por ProfeTools GT para directores, coordinadores, secretaría y docentes que buscan administrar todo el ciclo escolar desde un solo lugar.</p>
+      <div class="hero-badges" style="margin-bottom: 16px;">
+        <span class="hbadge verde">💻 Windows 10/11 &amp; 📱 Android</span>
+        <span class="hbadge azul">📋 Formato MINEDUC</span>
+        <span class="hbadge gold">☁️ Cloud Sync Privado (8 equipos)</span>
+        <span class="hbadge verde">🌐 Español / Inglés · 🌓 Modo Oscuro</span>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="#licencia" style="background: #065f46; color: white; padding: 11px 20px; border-radius: 9px; text-decoration: none; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;"><span>⭐</span> Prueba 30 Días / Licencia Q900</a>
+        <a href="#galeria" style="background: #ecfdf5; color: #065f46; border: 1.5px solid #a7f3d0; padding: 11px 18px; border-radius: 9px; text-decoration: none; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;"><span>🎬</span> Ver Video y Capturas</a>
+        <a href="#descargas" style="background: #e3f2fd; color: #0d47a1; border: 1.5px solid #bbdefb; padding: 11px 18px; border-radius: 9px; text-decoration: none; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;"><span>⬇️</span> Plataformas</a>
       </div>
     </div>
   </div>
 
   <!-- SOBRE LA APP -->
   <div class="section">
-    <h2>Sobre la Aplicación</h2>
-    <p>iCade automatiza las tareas más tediosas del ciclo escolar: desde el registro de alumnos hasta la generación de documentos oficiales en PDF listos para imprimir. Construido con tecnología moderna, funciona principalmente de forma local (sin depender de internet) y sincroniza en la nube cuando se necesita.</p>
-    <p>Adaptado a los estándares del <strong>MINEDUC de Guatemala</strong>, genera reportes en tamaño <strong>Oficio GT</strong> con el formato exacto requerido por las autoridades educativas.</p>
+    <h2>Sobre iCade GT</h2>
+    <p><strong>iCade GT (v1.0)</strong> automatiza la administración completa de tu centro educativo en Guatemala: expedientes digitales, calificaciones, asistencia, despacho de Mini-Apps offline para maestros, comisiones escolares y reportes oficiales en PDF tamaño Oficio.</p>
+    <p>Funciona <strong>100% sin internet</strong> mediante base de datos SQLite local (con respaldos JSON e importación desde Excel), ofrece interfaz <strong>bilingüe (Español / Inglés)</strong> con <strong>Modo Claro y Modo Oscuro</strong>, y se sincroniza de forma privada en hasta <strong>8 equipos simultáneos</strong> entre Windows y Android.</p>
 
     <div class="feature-grid">
       <div class="feature-item">
-        <span class="fi-icon">🎓</span>
-        <span class="fi-text">Expedientes digitales de estudiantes</span>
+        <span class="fi-icon">🎁</span>
+        <span class="fi-text">Prueba gratuita de 30 días sin tarjeta ni registro</span>
       </div>
       <div class="feature-item">
-        <span class="fi-icon">📊</span>
-        <span class="fi-text">Control académico por bimestres / trimestres</span>
+        <span class="fi-icon">💻</span>
+        <span class="fi-text">Multiplataforma: Windows 10/11 y Android</span>
+      </div>
+      <div class="feature-item">
+        <span class="fi-icon">📲</span>
+        <span class="fi-text">Mini-Apps offline para docentes por WhatsApp</span>
       </div>
       <div class="feature-item">
         <span class="fi-icon">🖨️</span>
-        <span class="fi-text">Generación de reportes PDF oficiales</span>
-      </div>
-      <div class="feature-item">
-        <span class="fi-icon">✅</span>
-        <span class="fi-text">Control de asistencia histórico</span>
+        <span class="fi-text">Boletas, Cuadro de Honor y Consolidados PDF</span>
       </div>
       <div class="feature-item">
         <span class="fi-icon">☁️</span>
-        <span class="fi-text">Cloud Sync — respaldo en la nube</span>
+        <span class="fi-text">Cloud Sync privado en Google Drive del colegio</span>
       </div>
       <div class="feature-item">
-        <span class="fi-icon">⚙️</span>
-        <span class="fi-text">Configuración personalizada del establecimiento</span>
+        <span class="fi-icon">🔗</span>
+        <span class="fi-text">Compatible con Control Docente GT</span>
       </div>
     </div>
   </div>
 
   <!-- MÓDULOS DETALLADOS -->
-  <div class="section">
-    <h2>Módulos Principales</h2>
-    <p>iCade está organizado en módulos especializados que cubren cada etapa del ciclo escolar:</p>
+  <div class="section" id="funcionalidades">
+    <h2>Funcionalidades y Módulos (v1.0)</h2>
+    <p>iCade GT integra herramientas administrativas y académicas pensadas para el trabajo diario de direcciones, coordinaciones y secretarías escolares:</p>
 
     <div class="modulos-grid">
       <div class="modulo-card">
         <div class="mod-header">
-          <span class="mod-icon">🎓</span>
-          <h3>Gestión de Estudiantes</h3>
+          <span class="mod-icon">🧭</span>
+          <h3>Panel Principal y Organización Académica</h3>
         </div>
-        <p>Crea expedientes digitales completos con foto, código personal, datos de contacto y asignación de docente guía. Organiza por Niveles, Grados y Secciones. Herramientas de selección masiva para traslados y promociones.</p>
+        <p>Administra niveles educativos, grados y secciones en <strong>vista de tarjetas o vista de lista/acordeón</strong>. Incluye búsqueda rápida por nombre, código o grado, indicadores en tiempo real de alumnos activos, retirados e incompletos, y <strong>buscador inteligente de duplicados</strong>.</p>
+      </div>
+
+      <div class="modulo-card">
+        <div class="mod-header">
+          <span class="mod-icon">🎓</span>
+          <h3>Expedientes Estudiantiles Completos</h3>
+        </div>
+        <p>Fotografía del estudiante (carga individual y masiva), código MINEDUC, <strong>ficha médica</strong> (alergias, medicamentos, tipo de sangre y contacto de emergencia), seguimiento de casos, contacto directo por <strong>WhatsApp</strong> con encargados y <strong>Editor Visual de Ficha de Inscripción</strong> personalizable en PDF.</p>
       </div>
 
       <div class="modulo-card">
         <div class="mod-header">
           <span class="mod-icon">📊</span>
-          <h3>Control Académico</h3>
+          <h3>Control de Calificaciones y Editor Rápido</h3>
         </div>
-        <p>Malla curricular adaptable: bimestres, trimestres o semestres. Configura la nota mínima de aprobación. El sistema calcula promedios y resultados finales de forma automática, sin fórmulas manuales.</p>
-      </div>
-
-      <div class="modulo-card">
-        <div class="mod-header">
-          <span class="mod-icon">🖨️</span>
-          <h3>Reportes PDF Oficiales</h3>
-        </div>
-        <p>Con un solo clic genera: Boletas de Calificaciones individuales, Cuadros Consolidados de Notas ordenados por clave, y Fichas de Rendimiento Grupal con estadísticas de aprobados/reprobados. Todo en tamaño Oficio GT.</p>
+        <p>Tabla ágil por grado y bimestre con encabezados fijos y alertas de bajo rendimiento (<code>&lt; 60 pts</code>). Generación instantánea en PDF de <strong>Boletas de Calificaciones</strong>, <strong>Cuadro de Honor</strong>, <strong>Cuadro de Promedios</strong>, <strong>Informes Integrales</strong>, <strong>Rendimiento por Curso</strong> y <strong>Consolidado General (Oficio)</strong>, más envío de avisos por WhatsApp.</p>
       </div>
 
       <div class="modulo-card">
         <div class="mod-header">
           <span class="mod-icon">✅</span>
-          <h3>Asistencia Histórica</h3>
+          <h3>Control de Asistencia Diaria</h3>
         </div>
-        <p>Calendario integrado para el registro diario. Justificación de ausencias, visualización de tendencias y control estricto de presencia estudiantil a lo largo de todo el ciclo escolar.</p>
+        <p>Registro por grado y fecha con estados <em>Presente</em>, <em>Ausente</em>, <em>Tarde</em> y <em>Justificado</em>. Incluye estadísticas de puntualidad e inasistencia, alertas tempranas y exportación de reportes a Excel.</p>
       </div>
 
       <div class="modulo-card">
         <div class="mod-header">
-          <span class="mod-icon">☁️</span>
-          <h3>Cloud Sync</h3>
+          <span class="mod-icon">📲</span>
+          <h3>Despacho y Recepción de Mini-Apps</h3>
         </div>
-        <p>Trabaja a máxima velocidad en tu base de datos local. Cuando lo necesites, sincroniza y respalda toda la información institucional en la nube. Garantiza cero pérdida de datos entre dispositivos.</p>
+        <p>Genera archivos <strong>HTML ligeros (offline)</strong> de notas y asistencia personalizados por docente para enviar por WhatsApp — los maestros no instalan nada. Incluye <strong>Bandeja de Recepción automática</strong> compatible con las Mini-Apps y con la app hermana <strong>Control Docente GT</strong>.</p>
       </div>
 
       <div class="modulo-card">
         <div class="mod-header">
-          <span class="mod-icon">⚙️</span>
-          <h3>Configuración Institucional</h3>
+          <span class="mod-icon">👩‍🏫</span>
+          <h3>Directorio de Maestros y Comisiones</h3>
         </div>
-        <p>Personaliza nombre del establecimiento, código, dirección, jornada y logotipo oficial. El logotipo se incrusta automáticamente en todos los reportes PDF generados.</p>
+        <p>Expediente del personal docente, carga académica y exportación a Excel. Módulo de <strong>Comisiones Escolares</strong> (Evaluación, Disciplina, Cultura, Deportes y más) con vista dividida para asignar coordinadores e integrantes mediante <strong>arrastrar y soltar (drag &amp; drop)</strong> y PDF oficial.</p>
+      </div>
+
+      <div class="modulo-card" style="grid-column: 1 / -1;">
+        <div class="mod-header">
+          <span class="mod-icon">🔐</span>
+          <h3>Multiusuario, Seguridad y Cloud Sync Privado</h3>
+        </div>
+        <p>Control de usuarios por roles y permisos granulares (<strong>Administrador, Coordinador y Docente/Secretaría</strong>), recuperación de contraseña de administrador mediante <strong>código OTP al correo</strong>, operación <strong>100% offline</strong> con respaldos portables JSON e importación masiva desde Excel, y sincronización privada en la nube para hasta <strong>8 equipos simultáneos</strong> (Windows y Android).</p>
       </div>
     </div>
   </div>
 
-  <!-- LICENCIA -->
-  <div class="section licencia">
-    <h2>⭐ Licencia iCade</h2>
-    <p>iCade es un software de escritorio con licencia de uso institucional. Solicita una demo personalizada o consulta por precios para tu establecimiento educativo.</p>
+  <!-- VIDEO PROMOCIONAL Y GALERÍA DE CAPTURAS -->
+  <div class="section" id="galeria">
+    <h2>🎬 Video Promocional y Galería de la Aplicación</h2>
+    <p>Conoce la interfaz real de <strong>iCade GT v1.0</strong> en acción: desde el panel principal hasta el despacho de Mini-Apps, boletas PDF y comisiones escolares.</p>
+
+    <div class="promo-video-wrap">
+      <video controls preload="metadata" poster="assets/poster_video.png">
+        <source src="assets/iCade_GT_Promo_1080p.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video HTML5.
+      </video>
+    </div>
+
+    <h3 style="font-family: 'Merriweather Sans', sans-serif; font-size: 16px; color: #065f46; margin-top: 24px;">Capturas Oficiales (1920×1080) — Haz clic para ampliar</h3>
+
+    <div class="gallery-wrap" id="icade-gallery-wrap">
+      <div class="gallery-track" id="icade-gallery-track">
+        <div class="gallery-slide">
+          <img src="assets/capturas/01_Dashboard.png" alt="Panel Principal y Organización Académica">
+          <div class="gallery-caption">1. Panel Principal — Niveles, grados, secciones e indicadores en tiempo real</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/02_Expediente.png" alt="Expediente Estudiantil Completo">
+          <div class="gallery-caption">2. Expediente Estudiantil — Foto, código MINEDUC, ficha médica y contacto WhatsApp</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/03_Calificaciones.png" alt="Control de Calificaciones">
+          <div class="gallery-caption">3. Control de Calificaciones — Promedios automáticos y alertas de bajo rendimiento</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/04_Editor_Notas.png" alt="Editor Rápido de Notas">
+          <div class="gallery-caption">4. Editor Rápido de Notas — Tabla ágil con encabezados fijos por grado y bimestre</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/05_Boletas_PDF.png" alt="Boletas y Reportes Oficiales PDF">
+          <div class="gallery-caption">5. Reportes Oficiales PDF — Boletas, Cuadro de Honor, Promedios y Consolidado Oficio</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/06_Asistencia.png" alt="Control de Asistencia Diaria">
+          <div class="gallery-caption">6. Control de Asistencia Diaria — Estadísticas, alertas y exportación a Excel</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/07_Despacho_MiniApps.png" alt="Despacho de Mini-Apps para Docentes">
+          <div class="gallery-caption">7. Despacho de Mini-Apps — Archivos HTML offline para enviar por WhatsApp</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/08_Recepcion_Notas.png" alt="Bandeja de Recepción Automática">
+          <div class="gallery-caption">8. Bandeja de Recepción — Importación automática desde Mini-Apps y Control Docente GT</div>
+        </div>
+        <div class="gallery-slide">
+          <img src="assets/capturas/09_Comisiones.png" alt="Comisiones Escolares Drag and Drop">
+          <div class="gallery-caption">9. Comisiones Escolares — Asignación por arrastrar y soltar y PDF oficial</div>
+        </div>
+      </div>
+      <button class="gallery-btn prev" type="button" onclick="icadeMove(-1)" aria-label="Anterior">‹</button>
+      <button class="gallery-btn next" type="button" onclick="icadeMove(1)" aria-label="Siguiente">›</button>
+    </div>
+
+    <div class="gallery-dots" id="icade-gallery-dots"></div>
+    <p class="gallery-counter"><span id="icade-gallery-cur">1</span> / <span id="icade-gallery-tot">9</span></p>
+  </div>
+
+  <div id="icade-lightbox" onclick="this.classList.remove('active')">
+    <img id="icade-lightbox-img" src="" alt="Vista ampliada">
+  </div>
+
+  <!-- PLATAFORMAS Y DESCARGA -->
+  <div class="section" id="descargas">
+    <h2>⬇️ Plataformas Disponibles (v1.0)</h2>
+    <p>Instala <strong>iCade GT</strong> en las computadoras de dirección/secretaría y en teléfonos o tablets Android del equipo administrativo. Incluye <strong>30 días de prueba gratuita completa</strong> sin tarjeta de crédito ni registro obligatorio.</p>
+
+    <div class="platforms-grid">
+      <div class="platform-card">
+        <h3>🪟 Windows 10 y 11</h3>
+        <p>Disponible en <strong>Microsoft Store</strong> e instalador nativo <code>.exe</code>. Ideal para dirección, secretaría y coordinación con pantallas grandes, impresión directa y exportación masiva.</p>
+      </div>
+      <div class="platform-card">
+        <h3>📱 Android (Teléfonos y Tablets)</h3>
+        <p>Disponible en <strong>Google Play Store</strong>. Lleva expedientes, asistencia, consultas de encargados por WhatsApp y recepción de notas contigo desde cualquier lugar del centro educativo.</p>
+      </div>
+      <div class="platform-card">
+        <h3>🌐 Bilingüe y Modo Oscuro</h3>
+        <p>Cambia instantáneamente entre <strong>Español e Inglés</strong> y alterna entre <strong>Modo Claro y Modo Oscuro</strong> en todos tus dispositivos Windows y Android.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LICENCIA Y PRECIOS -->
+  <div class="section licencia" id="licencia">
+    <h2>⭐ Licencia Institucional Anual — iCade GT</h2>
+    <p>Empieza hoy con <strong>30 días de prueba gratuita con todas las funciones desbloqueadas</strong>, sin tarjeta de crédito ni registro obligatorio. Cuando tu centro educativo esté listo, activa tu licencia institucional anual:</p>
+
+    <div class="price-header">
+      <div>
+        <div style="font-size: 11px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: #fde68a; margin-bottom: 6px;">Plan Institucional Oficial</div>
+        <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+          <span class="price-amount">Q900.00</span>
+          <span class="price-period">GTQ / Año · Hasta 8 equipos simultáneos</span>
+        </div>
+      </div>
+      <div class="trial-pill">🎁 Prueba gratuita de 30 días sin tarjeta</div>
+    </div>
 
     <div class="licencia-box">
-      <h3>¿Qué incluye la Licencia?</h3>
+      <h3>¿Qué incluye la Licencia Institucional?</h3>
       <ul>
-        <li><span>✓</span> Uso completo de todos los módulos sin restricciones.</li>
-        <li><span>✓</span> Generación ilimitada de reportes PDF oficiales (Boletas, Cuadros, Fichas).</li>
-        <li><span>✓</span> Módulo Cloud Sync para respaldo y sincronización en la nube.</li>
-        <li><span>✓</span> Configuración de múltiples establecimientos o jornadas.</li>
-        <li><span>✓</span> Actualizaciones de la plataforma incluidas durante la vigencia.</li>
-        <li><span>✓</span> Soporte técnico prioritario vía correo.</li>
+        <li><span>✓</span> Uso ilimitado de todos los módulos en hasta <strong>8 equipos simultáneos</strong> (combinando Windows y Android).</li>
+        <li><span>✓</span> Renovación anual que <strong>conserva los días restantes</strong> acumulados sin interrupciones.</li>
+        <li><span>✓</span> Reportes PDF ilimitados: Boletas, Cuadro de Honor, Promedios, Informes Integrales, Ficha de Inscripción y Consolidado Oficio.</li>
+        <li><span>✓</span> Despacho de Mini-Apps offline para docentes y Bandeja de Recepción compatible con Control Docente GT.</li>
+        <li><span>✓</span> Sincronización privada en la nube (Cloud Sync) sobre el propio Google Drive del establecimiento.</li>
+        <li><span>✓</span> Actualizaciones incluidas y soporte técnico directo por correo electrónico.</li>
       </ul>
     </div>
 
-    <a href="mailto:joseortiz@profetoolsgt.com" class="btn-comprar">Solicitar Demo / Información de Precio →</a>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+      <a href="mailto:profetoolsgt@gmail.com?subject=Licencia%20Institucional%20iCade%20GT%20(Q900/a%C3%B1o)" class="btn-comprar">Solicitar Demo / Adquirir Licencia — Q900/año →</a>
+    </div>
   </div>
 
-  <!-- GOOGLE DRIVE / CLOUD SYNC -->
+  <!-- GOOGLE DRIVE / CLOUD SYNC PRIVADO -->
   <div class="section info">
-    <h2>Integración Cloud Sync y Google Drive</h2>
-    <p><strong>iCade</strong> incluye un módulo de sincronización (Cloud Sync) que utiliza Google Drive para respaldar y compartir la información institucional entre los equipos autorizados del establecimiento.</p>
-    <p>Para garantizar una sincronización precisa y sin conflictos, la aplicación solicita el alcance <code>drive.metadata.readonly</code> de Google Drive. Este permiso se utiliza <strong>exclusivamente</strong> para leer las marcas de tiempo de los archivos de respaldo y determinar cuál dispositivo tiene la versión más reciente de los datos académicos.</p>
-    <p>iCade no accede, modifica ni comparte archivos personales ajenos al funcionamiento del módulo Cloud Sync. Todo el procesamiento ocurre de forma local y los respaldos residen únicamente en el Google Drive del establecimiento.</p>
+    <h2>☁️ Arquitectura Privada de Cloud Sync (Google Drive y Apps Script)</h2>
+    <p><strong>iCade GT</strong> ofrece sincronización opcional en la nube para compartir la base de datos entre hasta <strong>8 equipos</strong> (Windows y Android) mediante un <strong>servidor privado de Google Apps Script y Google Drive configurado directamente por cada centro educativo</strong>.</p>
+    <p><strong>Privacidad Absoluta:</strong> Los expedientes, fotografías, calificaciones, asistencia y archivos académicos residen exclusivamente en los equipos locales y en la cuenta de Google Drive del propio establecimiento. <strong>ProfeTools GT no almacena, no accede, no visualiza ni recopila ningún dato estudiantil o institucional.</strong></p>
   </div>
 
-  <!-- PRIVACIDAD -->
+  <!-- PRIVACIDAD Y SERVIDOR DE LICENCIAS -->
   <div class="section">
-    <h2>Privacidad y Seguridad de los Datos</h2>
-    <p>iCade opera principalmente de forma local, lo que significa que los datos académicos de tu institución nunca salen de tu equipo sin tu autorización explícita.</p>
-    <p>La información gestionada en la plataforma — expedientes de alumnos, calificaciones, asistencia — no es transmitida, vendida ni compartida con terceros bajo ninguna circunstancia. Permanece bajo el control total del establecimiento educativo.</p>
-    <p>Para más detalle, consulta nuestra <a href="privacidad.html" style="color: #065f46; font-weight: 700;">Política de Privacidad completa</a> y la página de <a href="seguridad.html" style="color: #065f46; font-weight: 700;">Seguridad y Controles de Google</a>.</p>
+    <h2>🔒 Privacidad y Gestión de Licencias</h2>
+    <p><strong>Servidor de Licencias de ProfeTools GT:</strong> El único dato gestionado por nuestros servidores corresponde estrictamente a la administración de licencias: validación de la clave institucional, correo electrónico del comprador (para entrega y renovación), fecha de expiración y conteo anónimo de equipos vinculados (máximo 8).</p>
+    <p>Toda la información académica permanece bajo control exclusivo del establecimiento educativo y nunca es vendida ni compartida con terceros. Consulta más detalles en nuestra <a href="privacidad.html" style="color: #065f46; font-weight: 700;">Política de Privacidad</a> y en <a href="seguridad.html" style="color: #065f46; font-weight: 700;">Seguridad y Google</a>.</p>
   </div>
 
   <!-- FOTOGRAFÍAS -->
   <div class="section warning">
-    <h2>Uso de Fotografías de Estudiantes</h2>
-    <p><strong>Importante:</strong> El uso, almacenamiento y administración de fotografías de estudiantes dentro de iCade es responsabilidad exclusiva del establecimiento educativo y del personal autorizado.</p>
-    <p>Las fotografías deben utilizarse únicamente con fines académicos, administrativos o de identificación institucional, conforme a las políticas internas del centro educativo y las regulaciones del MINEDUC.</p>
-    <p>Se recomienda contar con autorización previa de los padres de familia o representantes legales antes de almacenar fotografías de estudiantes dentro de la plataforma.</p>
-    <p>ProfeTools GT (el desarrollador) no recopila, visualiza ni comercializa fotografías de estudiantes y no se responsabiliza por usos indebidos realizados por usuarios de la aplicación.</p>
+    <h2>Uso de Fotografías y Fichas Médicas de Estudiantes</h2>
+    <p><strong>Importante:</strong> El uso, captura, almacenamiento y administración de fotografías y datos médicos de estudiantes dentro de iCade GT es responsabilidad exclusiva del establecimiento educativo y del personal autorizado.</p>
+    <p>Las fotografías y fichas médicas deben utilizarse únicamente con fines académicos, administrativos o de atención de emergencias escolares, contando con la autorización correspondiente de padres de familia o tutores legales conforme a las normativas del MINEDUC.</p>
+    <p>ProfeTools GT no recopila, visualiza ni almacena fotografías ni expedientes médicos en ningún servidor propio.</p>
   </div>
 
   <!-- ECOSISTEMA -->
   <div class="section ecosistema">
-    <h2>🔗 Ecosistema ProfeTools GT</h2>
-    <p>iCade no es una herramienta aislada. Forma parte del ecosistema ProfeTools GT, que ya incluye <strong>Control Docente GT</strong> — la plataforma líder de gestión académica para docentes en Guatemala.</p>
-    <p>La arquitectura modular de iCade está preparada para integrarse de forma nativa con Control Docente GT en el futuro, unificando la gestión administrativa del establecimiento con la labor diaria del docente en el aula bajo un mismo ecosistema tecnológico.</p>
+    <h2>🔗 Ecosistema ProfeTools GT — Integración Real con Control Docente GT</h2>
+    <p>iCade GT forma parte del ecosistema <strong>ProfeTools GT</strong> y ya se integra directamente con <strong>Control Docente GT</strong>. Los docentes pueden enviar sus calificaciones desde Control Docente GT o desde las Mini-Apps HTML sin instalar nada, y dirección las recibe automáticamente en la <strong>Bandeja de Recepción</strong> de iCade GT para emitir boletas y consolidados oficiales en segundos.</p>
   </div>
 
   <!-- ELIMINACIÓN DE LICENCIA Y DATOS -->
   <div class="section danger" id="eliminacion-datos" style="border-left: 5px solid #dc2626; background: #fffbfb;">
-    <h2 style="color: #991b1b;">🗑️ Solicitud de Eliminación de Licencia y Datos</h2>
-    <p>En cumplimiento con las directrices de privacidad y control de datos de Google, garantizamos el derecho a solicitar la revocación definitiva de tu licencia institucional y la eliminación de registros asociados en nuestros servidores.</p>
-    <p><strong>Requisito obligatorio:</strong> Para procesar la baja de forma legítima, debes proporcionar la <strong>Licencia Activa</strong> que se desea eliminar.</p>
+    <h2 style="color: #991b1b;">🗑️ Eliminación de Licencia y Datos</h2>
+    <p>Los datos locales y de Google Drive pertenecen al establecimiento y pueden eliminarse en cualquier momento desde sus equipos o su propia cuenta de Google Drive. Adicionalmente, puedes solicitar la baja definitiva de tu licencia y correo en el servidor de licencias de ProfeTools GT.</p>
+    <p><strong>Requisito:</strong> Proporciona tu <strong>Clave de Licencia</strong> o el <strong>Correo de Compra</strong> registrado para validar la titularidad.</p>
     <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
       <a href="eliminacion-datos.html" class="contact-email" style="background: #fee2e2; border-color: rgba(220,38,38,0.3); color: #dc2626; font-weight: 800;">
         🗑️ Ir al Formulario de Eliminación de Licencia →
       </a>
-      <span style="font-size: 13px; color: var(--texto-suave);">Procesamiento en 48-72 horas hábiles tras validación de titularidad.</span>
+      <span style="font-size: 13px; color: var(--texto-suave);">Procesamiento garantizado en 48 a 72 horas hábiles.</span>
     </div>
   </div>
 
   <!-- CONTACTO -->
   <div class="section">
     <h2>Contacto y Soporte</h2>
-    <p>Para consultas sobre iCade, solicitar una demostración, conocer los precios institucionales o recibir soporte técnico:</p>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">
-      ✉️ joseortiz@profetoolsgt.com
-    </a>
-    <a href="https://www.youtube.com/channel/UC_sn7XLc_RhnosidaP3kbAQ" target="_blank" class="contact-email" style="background: #fff0f0; border-color: rgba(204,0,0,0.18); color: #cc0000; margin-left: 10px;">
-      ▶️ Canal de YouTube
-    </a>
+    <p>Para solicitar una demostración de iCade GT, adquirir tu licencia institucional anual (Q900 / año) o recibir soporte técnico:</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <a href="mailto:profetoolsgt@gmail.com" class="contact-email">
+        ✉️ profetoolsgt@gmail.com
+      </a>
+      <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">
+        ✉️ joseortiz@profetoolsgt.com
+      </a>
+      <a href="https://www.youtube.com/channel/UC_sn7XLc_RhnosidaP3kbAQ" target="_blank" rel="noopener noreferrer" class="contact-email" style="background: #fff0f0; border-color: rgba(204,0,0,0.18); color: #cc0000;">
+        ▶️ Canal de YouTube
+      </a>
+    </div>
   </div>
 
   <!-- FOOTER -->
   <div class="footer">
-    <p>© 2026 iCade — ProfeTools GT. Todos los derechos reservados. · <a href="privacidad.html" style="color: inherit;">Privacidad</a> · <a href="terminos.html" style="color: inherit;">Términos</a> · <a href="eliminacion-datos.html" style="color: inherit; font-weight: 700;">Eliminación de Datos</a></p>
+    <p>© 2026 iCade GT — ProfeTools GT. Todos los derechos reservados. · <a href="privacidad.html" style="color: inherit;">Privacidad</a> · <a href="terminos.html" style="color: inherit;">Términos</a> · <a href="seguridad.html" style="color: inherit;">Seguridad</a> · <a href="eliminacion-datos.html" style="color: inherit; font-weight: 700;">Eliminación de Datos</a></p>
     <div class="dev">
       <img src="../Desarrollador (2).png" alt="ProfeTools GT" class="dev-logo">
       <span>Desarrollado por ProfeTools GT</span>
@@ -766,6 +1084,48 @@ body {
   </div>
 
 </div>
+
+<script>
+(function () {
+  const track = document.getElementById('icade-gallery-track');
+  if (!track) return;
+  const slides = track.querySelectorAll('.gallery-slide');
+  const dotsEl = document.getElementById('icade-gallery-dots');
+  const curEl = document.getElementById('icade-gallery-cur');
+  const totEl = document.getElementById('icade-gallery-tot');
+  const lightbox = document.getElementById('icade-lightbox');
+  const lightboxImg = document.getElementById('icade-lightbox-img');
+  let current = 0;
+  const total = slides.length;
+  totEl.textContent = total;
+
+  slides.forEach((slide, idx) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'gallery-dot' + (idx === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Ver captura ' + (idx + 1));
+    dot.addEventListener('click', () => goTo(idx));
+    dotsEl.appendChild(dot);
+
+    const img = slide.querySelector('img');
+    if (img) {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('active');
+      });
+    }
+  });
+
+  function goTo(n) {
+    current = (n + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dotsEl.querySelectorAll('.gallery-dot').forEach((d, i) => d.classList.toggle('active', i === current));
+    curEl.textContent = current + 1;
+  }
+
+  window.icadeMove = function (dir) { goTo(current + dir); };
+})();
+</script>
 <script src="../navidad.js" defer></script>
 </body>
 </html>

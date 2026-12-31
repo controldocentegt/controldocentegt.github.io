@@ -144,13 +144,13 @@ body {
 <div class="sidebar">
   <div class="sidebar-brand">
     <img src="../icade-icon.png" alt="iCade GT">
-    <h2>iCade</h2>
+    <h2>iCade GT</h2>
   </div>
-  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares.</p>
+  <p class="sidebar-sub">Información y Control Administrativo de Datos Escolares · v1.0</p>
   <p class="menu-label">Navegación</p>
   <nav class="menu">
     <a href="index.html"><span class="icon">🏠</span> Inicio</a>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="comprar"><span class="icon">⭐</span> Solicitar Demo / Precio</a>
+    <a href="index.html#licencia" class="comprar"><span class="icon">⭐</span> Licencia Anual (Q900)</a>
     <a href="privacidad.html" class="active"><span class="icon">🔒</span> Política de Privacidad</a>
     <a href="terminos.html"><span class="icon">📄</span> Términos de Uso</a>
     <a href="seguridad.html"><span class="icon">🛡️</span> Seguridad y Google</a>
@@ -187,69 +187,75 @@ body {
     <img src="../icade-icon.png" alt="Logo App" class="app-logo">
     <div class="hero-text">
       <h1>Política de Privacidad</h1>
-      <span class="badge">🗓 Última actualización: Mayo 2026</span>
+      <span class="badge">🗓 Última actualización: Diciembre 2026 · v1.0</span>
     </div>
   </div>
 
   <div class="section">
     <h2>Compromiso con la Privacidad</h2>
-    <p>En iCade, entendemos la sensibilidad de la información educativa. Respetamos y protegemos la privacidad de nuestros usuarios y de los centros educativos que confían en nosotros para la administración de su ciclo escolar.</p>
-    <p>Esta Política de Privacidad describe cómo se gestiona y protege la información dentro del software de escritorio iCade y su módulo asociado Cloud Sync.</p>
+    <p>En <strong>iCade GT</strong>, entendemos la sensibilidad de la información educativa. Respetamos y protegemos la privacidad de los centros educativos, directores, coordinadores, docentes y estudiantes que confían en nuestra plataforma.</p>
+    <p>Esta Política de Privacidad describe cómo se gestiona y protege la información dentro de <strong>iCade GT</strong>, una <strong>aplicación multiplataforma para Windows 10/11 y Android</strong> desarrollada por ProfeTools GT, incluyendo su módulo opcional de sincronización privada en la nube (Cloud Sync) y sus Mini-Apps offline para docentes.</p>
   </div>
 
   <div class="section">
-    <h2>Información Almacenada</h2>
-    <p>Al ser un software de escritorio integral, la gran mayoría de la información se procesa y almacena localmente en el equipo del usuario para garantizar velocidad y privacidad. La información que gestionas puede incluir:</p>
+    <h2>Información Almacenada Localmente</h2>
+    <p><strong>iCade GT</strong> funciona 100% offline mediante una base de datos SQLite local en cada equipo autorizado (Windows o Android) para garantizar velocidad, autonomía y privacidad. La información gestionada por el establecimiento educativo puede incluir:</p>
     <ul class="data-list">
-      <li>Expedientes de alumnos</li>
-      <li>Fotografías de alumnos</li>
-      <li>Calificaciones y notas</li>
-      <li>Asistencia y reportes</li>
-      <li>Datos del establecimiento</li>
-      <li>Archivos PDF exportados</li>
+      <li>Expedientes y códigos MINEDUC</li>
+      <li>Fotografías y fichas médicas</li>
+      <li>Calificaciones y seguimiento de casos</li>
+      <li>Asistencia diaria y reportes</li>
+      <li>Directorio docente y comisiones</li>
+      <li>Respaldos JSON y archivos PDF/Excel</li>
     </ul>
   </div>
 
   <div class="section info">
-    <h2>Uso de Google Drive y Controles (Cloud Sync)</h2>
-    <p><strong>iCade</strong> incluye una característica de vanguardia llamada <em>Cloud Sync</em>, diseñada para respaldar y compartir información institucional garantizando que nunca pierdas datos.</p>
-    <p>Para lograrlo de manera segura, la aplicación puede solicitar acceso a tu cuenta de Google Drive para funciones de sincronización:</p>
+    <h2>Sincronización Privada en la Nube (Google Apps Script y Google Drive)</h2>
+    <p><strong>iCade GT</strong> ofrece un módulo opcional de sincronización en la nube (<em>Cloud Sync</em>) para compartir la información institucional en hasta <strong>8 equipos simultáneos</strong> (Windows y Android).</p>
     <ul>
-      <li><strong>Lectura de Metadatos:</strong> Solicitamos permisos mínimos (como <code>drive.metadata.readonly</code>) para comprobar las versiones y marcas de tiempo de los archivos de respaldo institucionales.</li>
-      <li><strong>Integridad de Datos:</strong> Este acceso nos permite garantizar una sincronización sin conflictos entre múltiples dispositivos (por ejemplo, entre el Director, Coordinador y docentes).</li>
-      <li><strong>Total Privacidad:</strong> iCade no lee, altera ni elimina ningún archivo personal de tu Google Drive ajeno al ecosistema de la aplicación. Todo se almacena localmente y se respalda en la nube bajo tu propio control.</li>
+      <li><strong>Servidor Privado del Establecimiento:</strong> Cloud Sync funciona mediante un <strong>servidor privado de Google Apps Script y Google Drive configurado directamente por cada centro educativo</strong>.</li>
+      <li><strong>Cero Acceso por Parte de ProfeTools GT:</strong> <strong>ProfeTools GT no almacena, no accede, no visualiza ni recopila</strong> expedientes, fotografías, fichas médicas, calificaciones, asistencia ni archivos de ningún establecimiento.</li>
+      <li><strong>Control Total:</strong> La base de datos sincronizada, las transferencias desde Mini-Apps y los envíos desde Control Docente GT residen exclusivamente en los dispositivos del colegio y en su propia cuenta de Google Drive.</li>
     </ul>
-    <p style="margin-top: 10px;"><strong>Declaración de Cumplimiento de Políticas de Datos:</strong> El uso y la transferencia por parte de iCade de la información recibida de las APIs de Google a cualquier otra aplicación se adherirá a la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" style="color: var(--azul-med); font-weight: 700; text-decoration: underline;">Política de Datos del Usuario de los Servicios de Google API</a>, incluyendo sus requisitos de <strong>Uso Limitado (Limited Use Requirements)</strong>.</p>
+    <p style="margin-top: 10px;"><strong>Declaración de Cumplimiento de Google API:</strong> Cualquier interacción con los servicios de Google se realiza bajo el control del establecimiento y en cumplimiento con la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" style="color: var(--azul-med); font-weight: 700; text-decoration: underline;">Política de Datos del Usuario de los Servicios de Google API</a>, incluyendo sus requisitos de <strong>Uso Limitado (Limited Use Requirements)</strong>.</p>
   </div>
 
   <div class="section">
-    <h2>Seguridad en iCade</h2>
-    <p>Implementamos arquitecturas de software modernas para asegurar que tus bases de datos locales y tus respaldos en la nube estén protegidos contra accesos no autorizados, corrupción de datos o pérdidas accidentales.</p>
-    <p>Nuestra plataforma está diseñada bajo principios "Privacy by Design", otorgando total control a la administración escolar sobre sus propios registros y la distribución de los mismos.</p>
+    <h2>Servidor de Licencias de ProfeTools GT</h2>
+    <p>El <strong>único dato gestionado por los servidores de ProfeTools GT</strong> corresponde exclusivamente a la administración y validación de licencias institucionales:</p>
+    <ul class="data-list">
+      <li>Validación de la clave de licencia</li>
+      <li>Correo del comprador (entrega/renovación)</li>
+      <li>Fecha de expiración de la licencia</li>
+      <li>Conteo anónimo de equipos vinculados (máx. 8)</li>
+    </ul>
+    <p style="margin-top: 10px;">Durante la prueba gratuita de 30 días no se requiere tarjeta de crédito ni registro obligatorio. ProfeTools GT no vende ni comparte información con terceros ni utiliza datos educativos con fines publicitarios.</p>
   </div>
 
   <div class="section warning">
     <h2>Manejo de Fotografías y Datos Sensibles</h2>
-    <p><strong>Importante:</strong> El uso, captura y almacenamiento de fotografías o datos personales de estudiantes es responsabilidad exclusiva del centro educativo y de los usuarios que operen iCade.</p>
-    <p>Recomendamos encarecidamente contar con los consentimientos informados correspondientes por parte de los padres, tutores o representantes legales, siguiendo los estándares educativos y regulaciones vigentes en el país (como los requerimientos del MINEDUC).</p>
-    <p>ProfeTools GT (el desarrollador) no recopila, visualiza ni comercializa esta información bajo ninguna circunstancia. Tu base de datos y tus archivos te pertenecen.</p>
+    <p><strong>Importante:</strong> El uso, captura y almacenamiento de fotografías, fichas médicas (alergias, medicamentos, tipo de sangre, emergencias) o datos personales de estudiantes es responsabilidad exclusiva del centro educativo y del personal autorizado que opere iCade GT.</p>
+    <p>El establecimiento debe contar con las autorizaciones correspondientes de padres de familia o tutores legales conforme a las regulaciones del MINEDUC. ProfeTools GT no recopila, visualiza ni almacena esta información.</p>
   </div>
 
   <div class="section danger" style="border-left: 5px solid #dc2626; background: #fffbfb;">
     <h2 style="color: #991b1b;">Eliminación de Licencia y Supresión de Datos</h2>
-    <p>Cualquier centro educativo o usuario autorizado puede solicitar en cualquier momento la revocación de su licencia institucional y la baja de registros en nuestros servidores.</p>
-    <p><strong>Requisito Indispensable:</strong> Se debe proporcionar el <strong>Código de Licencia Activa</strong> que se desea dar de baja.</p>
-    <p>Para instrucciones y acceder al asistente oficial, consulta nuestra página de <a href="eliminacion-datos.html" style="color: #dc2626; font-weight: 800; text-decoration: underline;">Solicitud de Eliminación de Licencia y Datos</a>.</p>
+    <p>Los datos locales y de Google Drive pertenecen al centro educativo y pueden eliminarse en cualquier momento desde sus propios dispositivos o su cuenta de Google Drive.</p>
+    <p>Para solicitar la baja de tu clave de licencia y correo en el servidor de licencias de ProfeTools GT, solo debes indicar tu <strong>Clave de Licencia</strong> o <strong>Correo de Compra</strong> en nuestra página de <a href="eliminacion-datos.html" style="color: #dc2626; font-weight: 800; text-decoration: underline;">Solicitud de Eliminación de Licencia y Datos</a>.</p>
   </div>
 
   <div class="section">
     <h2>Contacto y Soporte</h2>
-    <p>Para resolver cualquier duda relacionada con la privacidad de los datos en iCade o nuestro uso de servicios de terceros como Google Drive, por favor contáctanos:</p>
-    <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">✉️ joseortiz@profetoolsgt.com</a>
+    <p>Para resolver cualquier duda relacionada con la privacidad de los datos en iCade GT, contáctanos:</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <a href="mailto:profetoolsgt@gmail.com" class="contact-email">✉️ profetoolsgt@gmail.com</a>
+      <a href="mailto:joseortiz@profetoolsgt.com" class="contact-email">✉️ joseortiz@profetoolsgt.com</a>
+    </div>
   </div>
 
   <div class="footer">
-    <p>© 2026 iCade — ProfeTools GT. Todos los derechos reservados.</p>
+    <p>© 2026 iCade GT — ProfeTools GT. Todos los derechos reservados.</p>
     <div class="dev">
       <img src="../Desarrollador (2).png" alt="ProfeTools GT" class="dev-logo">
       <span>Desarrollado por ProfeTools GT</span>
